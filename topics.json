@@ -57,7 +57,6 @@
     "liquidité boursière": "2026-08-31",
     "marché du crédit (comment les banques se répartissent risques et clients)": "2026-09-01",
     "marché primaire vs marché secondaire": "2026-09-08",
-    "market maker (animateur de marché)": "2026-07-31",
     "mesure d'impact (investissement ESG / impact investing)": "2026-09-09",
     "mobile money — pourquoi le cash reste roi pour les gros paiements": "2026-10-21",
     "modèles économiques (comment anticiper les chocs avec des outils de prévision)": "2026-10-13",
@@ -65,7 +64,6 @@
     "nano-crédit (micro-finance au service des activités informelles)": "2026-08-25",
     "note souveraine": "2026-08-10",
     "note souveraine (agences de notation / Moody's)": "2026-08-10",
-    "obligation \"Samouraï\" (dette émise sur un marché étranger dans sa devise locale)": "2026-07-30",
     "operating partner (rôle actif dans la gestion opérationnelle d'une entreprise)": "2026-09-16",
     "place financière (pourquoi le choix du siège d'une bourse compte)": "2026-10-05",
     "pression fiscale (ratio impôts/PIB)": "2026-10-15",
@@ -79,6 +77,7 @@
     "rentabilité réelle (cash vs production)": "2026-11-10",
     "restructuration de dette souveraine": "2026-09-07",
     "risque cyber (cybersécurité comme risque financier pour une entreprise cotée)": "2026-08-28",
+    "risque de change": "2026-11-30",
     "risque de concentration": "2026-08-05",
     "risque de contrepartie": "2026-09-22",
     "risque de crédit": "2026-08-17",
@@ -153,8 +152,6 @@
     "exportations d'huile d'olive tunisienne (bond de 50 %)": "2026-11-20",
     "financement des clubs de football de D1 au Togo (70 millions FCFA par club)": "2026-08-04",
     "hausse des exportations sénégalaises (pétrole et or, +50 % en 2025)": "2026-08-03",
-    "impact économique du Grand Magal de Touba (630 milliards FCFA)": "2026-07-30",
-    "indemnisation réclamée à la BEAC après concours annulé (30 milliards FCFA)": "2026-07-31",
     "industrie automobile au Ghana — Zonda Tec porte sa capacité à 12 000 véhicules par an": "2026-09-17",
     "industrie musicale africaine — fossé entre influence et revenus (SIMA 2026)": "2026-11-19",
     "insécurité alimentaire en Afrique de l'Ouest (41,8 millions de personnes)": "2026-10-23",
@@ -189,6 +186,7 @@
     "vol de pétrole au Nigeria (3,33 millions de barils en 2025)": "2026-11-06",
     "véhicule électrique sur la route Lomé-Kara (Togo) — coût à l'usage vs infrastructure": "2026-08-31",
     "Éthiopie et la CAN 2028 (52 ans sans organiser la compétition)": "2026-08-27",
+    "économie bleue ivoirienne (8 % du PIB, 4 055 milliards FCFA)": "2026-11-30",
     "étoile d'Angélique Kidjo sur le Hollywood Walk of Fame (2 854e étoile, 5 Grammy)": "2026-08-20"
   },
   "sack_funfact": {
@@ -219,7 +217,6 @@
     "Dakar 2026 — les JOJ comme levier économique pour la jeunesse sénégalaise": "2026-11-02",
     "Dangote Refinery et l'IPO du siècle au Nigeria": "2026-08-18",
     "Djidji Ayokwe, le tambour parleur de Côte d'Ivoire": "2026-08-10",
-    "FIFA Forward Enterprise et privatisation des revenus de la Coupe du Monde": "2026-07-31",
     "Festival Zéro Polémique / résilience culturelle à Bukavu (RDC)": "2026-11-16",
     "Festival international du film de la mer Rouge reporté à 2027": "2026-09-23",
     "Francis Ngannou — reconversion dans l'hôtellerie à Batié, Cameroun": "2026-09-08",
@@ -269,7 +266,6 @@
     "compétitivité des championnats africains / économie du football de ligue": "2026-10-20",
     "conférence stratégique de la CAF à Sal — le football africain comme industrie": "2026-10-09",
     "cosplay à Nairobi — la jeunesse africaine s'approprie la pop culture mondiale": "2026-08-26",
-    "coupures d'électricité en Tunisie et pertes agricoles (200 000 poulets)": "2026-07-30",
     "diw-nior du Ferlo (Sénégal) — l'or blanc des femmes peules": "2026-09-07",
     "déforestation et charbon de bois en Centrafrique — quand les forêts mangent les rivières": "2026-10-23",
     "fintech rénovant un terrain de basket à Abidjan": "2026-10-07",
@@ -288,7 +284,12 @@
     "transfert d'Habibou Ouédraogo de l'Asec Abidjan à l'Olympique de Marseille": "2026-08-21",
     "transformatrices de poisson au Togo et modernisation du secteur informel": "2026-09-01",
     "université nigériane alimentée par une mini-centrale solaire (3,3 MWp, 2 MWh de stockage)": "2026-09-17",
+    "usine de transformation de riz à Odienné pour l'autonomisation des femmes": "2026-11-30",
     "Éthiopie — protections hygiéniques réutilisables d'Hanan Ahmed": "2026-11-12",
     "éolienne artisanale à Gaza — l'ingéniosité face à la crise": "2026-11-06"
+  },
+  "unsplash": {
+    "Dzzs2EFckLk": "2026-11-30",
+    "STAQR34QLeI": "2026-11-30"
   }
 }
