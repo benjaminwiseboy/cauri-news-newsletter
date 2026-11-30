@@ -341,7 +341,7 @@ def run(scraped: ScrapeOutput, selection: SelectOutput,
         f"IMAGE_SACK: <mots-clés EN ANGLAIS>\n<!DOCTYPE html> … </html>"
     )
 
-    raw = complete_text(config.MODEL_WRITE, system, user, temperature=0.7, name="write")
+    raw = complete_text(config.MODEL_WRITE, system, user, temperature=0.7)
     meta, html_part = _parse_meta(raw)
     html = _extract_html(html_part)
     if "<body" not in html.lower():
