@@ -1,24 +1,4 @@
 {
-  "u:http://fr.africanews.com/2026/10/14/russieetats-unis-negociations-sur-le-diesel-malgre-les-sanctions": {
-    "date": "2026-10-16",
-    "title": "Guerre en Ukraine : la Russie et les USA négocient sur le diesel malgré les sanctions"
-  },
-  "u:http://fr.africanews.com/2026/10/15/burkina-faso-ibrahim-traore-lance-une-ligue-de-la-souverainete": {
-    "date": "2026-10-16",
-    "title": "Football : Traoré lance une \"Ligue de la souveraineté\" au Burkina Faso"
-  },
-  "u:http://fr.africanews.com/2026/10/15/centrafrique-des-repas-pour-encourager-la-scolarisation": {
-    "date": "2026-10-16",
-    "title": "Centrafrique : des repas pour encourager la scolarisation"
-  },
-  "u:http://fr.africanews.com/2026/10/15/industrie-pharmaceutique-lafrique-en-quete-de-souverainete-sanitaire-business-africa": {
-    "date": "2026-10-16",
-    "title": "Industrie pharmaceutique : l’Afrique en quête de souveraineté sanitaire [Business Africa]"
-  },
-  "u:http://fr.africanews.com/2026/10/15/tanzanie-un-accord-historique-de-42-milliards-de-dollars-sur-le-gaz-naturel-en-vue": {
-    "date": "2026-10-16",
-    "title": "La Tanzanie se rapproche d'un accord de 42 milliards de dollars sur le gaz naturel"
-  },
   "u:http://fr.africanews.com/2026/10/16/afrique-du-sud-un-pere-et-son-fils-sauvent-des-colonies-dabeilles-sauvages": {
     "date": "2026-10-19",
     "title": "Afrique du Sud : un père et son fils sauvent des colonies d’abeilles sauvages"
@@ -223,6 +203,10 @@
     "date": "2026-10-26",
     "title": "Banque du Caire share sale boosted to 45% to meet demand"
   },
+  "u:https://api.worldbank.org/v2/country/ben/indicator/fx.own.totl.zs": {
+    "date": "2026-12-02",
+    "title": "Adultes ayant un compte (%) — Benin (2024) : 51.8432060403598"
+  },
   "u:https://api.worldbank.org/v2/country/ben/indicator/ny.gdp.mktp.kd.zg": {
     "date": "2026-11-25",
     "title": "Croissance du PIB (%) — Benin (2025) : 8.07408453688336"
@@ -231,17 +215,33 @@
     "date": "2026-11-30",
     "title": "Croissance du PIB (%) — Burkina Faso (2025) : 5.29461839319283"
   },
+  "u:https://api.worldbank.org/v2/country/civ/indicator/fx.own.totl.zs": {
+    "date": "2026-12-02",
+    "title": "Adultes ayant un compte (%) — Cote d'Ivoire (2024) : 57.5676269730853"
+  },
   "u:https://api.worldbank.org/v2/country/civ/indicator/ny.gdp.mktp.kd.zg": {
     "date": "2026-11-25",
     "title": "Croissance du PIB (%) — Cote d'Ivoire (2025) : 6.4999999999999"
+  },
+  "u:https://api.worldbank.org/v2/country/mli/indicator/fx.own.totl.zs": {
+    "date": "2026-12-02",
+    "title": "Adultes ayant un compte (%) — Mali (2024) : 54.7454806007539"
   },
   "u:https://api.worldbank.org/v2/country/mli/indicator/ny.gdp.mktp.kd.zg": {
     "date": "2026-11-25",
     "title": "Croissance du PIB (%) — Mali (2025) : 5.59946842896643"
   },
+  "u:https://api.worldbank.org/v2/country/ner/indicator/fx.own.totl.zs": {
+    "date": "2026-12-02",
+    "title": "Adultes ayant un compte (%) — Niger (2024) : 14.8268991865027"
+  },
   "u:https://api.worldbank.org/v2/country/ner/indicator/ny.gdp.mktp.kd.zg": {
     "date": "2026-11-25",
     "title": "Croissance du PIB (%) — Niger (2025) : 7.00782960149"
+  },
+  "u:https://api.worldbank.org/v2/country/sen/indicator/fx.own.totl.zs": {
+    "date": "2026-12-02",
+    "title": "Adultes ayant un compte (%) — Senegal (2024) : 76.4609257473503"
   },
   "u:https://api.worldbank.org/v2/country/sen/indicator/ny.gdp.mktp.kd.zg": {
     "date": "2026-11-25",
@@ -283,10 +283,6 @@
     "date": "2026-11-16",
     "title": "Global oil demand to fall 2.7m bpd in 2026 as high prices curb consumption – IEA"
   },
-  "u:https://businessday.ng/energy/power/article/eko-ikeja-abuja-discos-record-highest-metering-rate-as-metered-customers-hit-8-04mn": {
-    "date": "2026-10-16",
-    "title": "Eko, Ikeja, Abuja DisCos record highest metering rate, as metered customers hit 8.04mn"
-  },
   "u:https://businessday.ng/pro/article/nigerias-oil-ambitions-collide-with-cash-crunch-among-smaller-producers": {
     "date": "2026-11-20",
     "title": "Nigeria’s oil ambitions collide with cash crunch among smaller producers"
@@ -302,10 +298,6 @@
   "u:https://ecomatin.net/cameroun-biere-sodas-eau-minerale-le-detail-des-nouvelles-taxes-prevues-en-2027": {
     "date": "2026-11-30",
     "title": "Cameroun : bière, sodas, eau minérale… le détail des nouvelles taxes prévues en 2027"
-  },
-  "u:https://ecomatin.net/cameroun-congelcam-alerte-sur-un-risque-de-penurie-de-poisson-des-fin-novembre": {
-    "date": "2026-10-16",
-    "title": "Cameroun : Congelcam alerte sur un risque de pénurie de poisson dès fin novembre"
   },
   "u:https://ecomatin.net/cameroun-la-bad-ouvre-une-facilite-de-26-milliards-fcfa-pour-financer-le-commerce-exterieur": {
     "date": "2026-10-23",
@@ -354,14 +346,6 @@
   "u:https://ecomatin.net/transport-aerien-air-france-va-augmenter-de-pres-de-70-son-offre-vers-malabo": {
     "date": "2026-10-23",
     "title": "Transport aérien : Air France va augmenter de près de 70 % son offre vers Malabo"
-  },
-  "u:https://fr.allafrica.com/stories/202610150553.html": {
-    "date": "2026-10-16",
-    "title": "Cote d'Ivoire: Conseil des ministres - Le budget 2027 fix&#xe9; &#xe0; 18 466 milliards de FCFA"
-  },
-  "u:https://fr.allafrica.com/stories/202610150568.html": {
-    "date": "2026-10-16",
-    "title": "Togo: Accord douanier avec les pays de l'AES"
   },
   "u:https://fr.allafrica.com/stories/202610170208.html": {
     "date": "2026-10-19",
@@ -903,10 +887,6 @@
     "date": "2026-11-13",
     "title": "Visite d’Etat du président botswanais en Côte d’Ivoire"
   },
-  "u:https://fr.apanews.net/governance/football-la-caf-augmente-les-subventions-aux-associations-membres": {
-    "date": "2026-10-16",
-    "title": "La CAF augmente les subventions aux associations membres"
-  },
   "u:https://fr.apanews.net/governance/senegal-le-budget-de-la-microfinance-baisse-de-238-en-2027": {
     "date": "2026-11-11",
     "title": "Sénégal : le budget de la Microfinance baisse de 2,38 % en 2027"
@@ -1127,10 +1107,6 @@
     "date": "2026-10-19",
     "title": "Afreximbank’s Zimbabwe Country Brief explores the country’s Critical Mineral advantage and reform-driven economic outlook"
   },
-  "u:https://www.afreximbank.com/ethiopia-joins-papss-network-as-national-bank-of-ethiopia-and-papss-announce-the-2nd-edition-of-cowry-in-addis-ababa": {
-    "date": "2026-10-16",
-    "title": "Ethiopia Joins PAPSS Network as National Bank of Ethiopia and PAPSS Announce the 2nd Edition of COWRY in Addis Ababa"
-  },
   "u:https://www.afreximbank.com/sixth-african-sub-sovereign-governments-network-afsnet-investment-conference": {
     "date": "2026-11-17",
     "title": "SIXTH AFRICAN SUB-SOVEREIGN GOVERNMENTS NETWORK (AfSNET) INVESTMENT CONFERENCE"
@@ -1239,10 +1215,6 @@
     "date": "2026-11-16",
     "title": "La Société ivoirienne de raffinage étudie une cotation à la BRVM"
   },
-  "u:https://www.agenceecofin.com/actualites-finance/1510-142466-bgfi-holding-corporation-sursouscription-de-l-ouverture-du-capital-par-appel-public-a-l-epargne": {
-    "date": "2026-10-16",
-    "title": "BGFI Holding Corporation : sursouscription de l’ouverture du capital par appel public à l’épargne"
-  },
   "u:https://www.agenceecofin.com/actualites-finance/1611-143448-senegal-le-budget-2027-rejete-en-commission-sur-fond-de-contestation-des-previsions": {
     "date": "2026-11-17",
     "title": "Sénégal : le budget 2027 rejeté en commission sur fond de contestation des prévisions"
@@ -1318,6 +1290,10 @@
   "u:https://www.agenceecofin.com/actualites-finance/2810-142831-ecobank-accroit-son-benefice-de-12-malgre-le-repli-de-l-uemoa-et-le-nigeria-toujours-fragile": {
     "date": "2026-10-29",
     "title": "Ecobank accroît son bénéfice de 12 %, malgré le repli de l’UEMOA et le Nigeria toujours fragile"
+  },
+  "u:https://www.agenceecofin.com/actualites-industries/0112-143930-prix-du-cuivre-retour-sur-un-mois-de-novembre-decevant-sur-les-marches-mondiaux": {
+    "date": "2026-12-02",
+    "title": "Prix du cuivre : retour sur un mois de novembre décevant sur les marchés mondiaux"
   },
   "u:https://www.agenceecofin.com/actualites-industries/0311-143051-maroc-shell-securise-l-achat-de-la-future-production-de-biocarburants-de-nador": {
     "date": "2026-11-04",
@@ -1495,10 +1471,6 @@
     "date": "2026-11-12",
     "title": "Kenya : la mutualisation des moyens pour élargir l'accès à la cybersécurité"
   },
-  "u:https://www.agenceecofin.com/actualites-numerique/1510-142448-la-tunisie-mise-sur-des-laboratoires-d-ia-pour-rapprocher-formation-et-emploi": {
-    "date": "2026-10-16",
-    "title": "La Tunisie mise sur des laboratoires d’IA pour rapprocher formation et emploi"
-  },
   "u:https://www.agenceecofin.com/actualites-numerique/2010-142571-cyber-africa-forum-2026-ia-cybersecurite-et-confiance-numerique-au-programme-a-cotonou": {
     "date": "2026-10-21",
     "title": "Cyber Africa Forum 2026 : IA, cybersécurité et confiance numérique au programme à Cotonou"
@@ -1610,10 +1582,6 @@
   "u:https://www.agenceecofin.com/actualites/1411-143426-manganese-apres-le-gabon-et-le-ghana-la-cote-d-ivoire-rejoint-la-course-a-la-transformation-locale": {
     "date": "2026-11-16",
     "title": "Manganèse : après le Gabon et le Ghana, la Côte d’Ivoire rejoint la course à la transformation locale"
-  },
-  "u:https://www.agenceecofin.com/actualites/1510-142459-era-dabla-norris-du-fmi-les-reformes-fiscales-internationales-ne-doivent-pas-se-substituer-aux-efforts-nationaux-mais-les-completer-pour-ameliorer-la-fiscalite": {
-    "date": "2026-10-16",
-    "title": "Era Dabla-Norris, du FMI : « les réformes fiscales internationales ne doivent pas se substituer aux efforts nationaux, mais les compléter pour améliorer la fiscalité »"
   },
   "u:https://www.agenceecofin.com/actualites/1511-143431-prix-de-la-bauxite-la-guinee-veut-faire-de-l-indice-gbx-une-reference-pour-les-contrats": {
     "date": "2026-11-16",
@@ -1803,6 +1771,14 @@
     "date": "2026-11-25",
     "title": "Maroc: un «mode d'emploi» remis aux entreprises pour exporter en Chine sans droits de douane"
   },
+  "u:https://www.rfi.fr/fr/afrique/20261201-ghana-le-syst%c3%a8me-bancaire-perturb%c3%a9-par-des-cyberattaques": {
+    "date": "2026-12-02",
+    "title": "Ghana: le système bancaire perturbé par des cyberattaques"
+  },
+  "u:https://www.rfi.fr/fr/afrique/20261201-la-raffinerie-dangote-l%c3%a8ve-2-milliards-de-dollars-lors-de-la-plus-grande-introduction-en-bourse-d-afrique": {
+    "date": "2026-12-02",
+    "title": "La raffinerie Dangote lève 2 milliards de dollars lors de la plus grande introduction en bourse d'Afrique"
+  },
   "u:https://www.sikafinance.com/marches/afg-holding-recompense-pour-la-conduite-du-changement_65152": {
     "date": "2026-10-22",
     "title": "AFG Holding récompensé pour la conduite du changement"
@@ -1903,10 +1879,6 @@
     "date": "2026-11-27",
     "title": "BRVM : NSIA Banque CI à contre-courant d'un marché sous pression"
   },
-  "u:https://www.sikafinance.com/marches/brvm-orange-ci-rebondit-et-entraine-le-marche-dans-son-sillage_64986": {
-    "date": "2026-10-16",
-    "title": "BRVM : Orange CI rebondit et entraîne le marché dans son sillage"
-  },
   "u:https://www.sikafinance.com/marches/brvm-sicable-s-illustre-dans-une-seance-de-reprise_65655": {
     "date": "2026-11-12",
     "title": "BRVM : SICABLE s'illustre dans une séance de reprise"
@@ -1934,10 +1906,6 @@
   "u:https://www.sikafinance.com/marches/brvm-total-senegal-gagne-plus-de-7-dans-un-marche-toujours-attentiste_65150": {
     "date": "2026-10-22",
     "title": "BRVM : Total Sénégal gagne plus de 7 % dans un marché toujours attentiste"
-  },
-  "u:https://www.sikafinance.com/marches/burkina-faso-coris-bank-mobilise-4-milliards-fcfa-pour-deux-entreprises-locales_64970": {
-    "date": "2026-10-16",
-    "title": "Burkina Faso : Coris Bank mobilise 4 milliards FCFA pour deux entreprises locales"
   },
   "u:https://www.sikafinance.com/marches/burkina-faso-les-investissements-dans-les-services-publics-affichent-une-efficacite-de-seulement-37_65099": {
     "date": "2026-10-21",
@@ -1983,10 +1951,6 @@
     "date": "2026-10-19",
     "title": "Côte d’Ivoire : AGRA lance à Abidjan VALUE4HER pour connecter les entreprises féminines aux financements et aux marchés"
   },
-  "u:https://www.sikafinance.com/marches/cote-divoire-apres-34-ans-le-cadre-petrolier-se-modernise-pour-integrer-les-biocarburants_64982": {
-    "date": "2026-10-16",
-    "title": "Côte d’Ivoire : Après 34 ans, le cadre pétrolier se modernise pour intégrer les biocarburants"
-  },
   "u:https://www.sikafinance.com/marches/cote-divoire-le-fonds-de-lopep-prevoit-jusqua-500-millions-de-dollars-de-financements-sur-2026-2029_65013": {
     "date": "2026-10-19",
     "title": "Côte d’Ivoire : Le Fonds de l’OPEP prévoit jusqu’à 500 millions de dollars de financements sur 2026-2029"
@@ -2006,10 +1970,6 @@
   "u:https://www.sikafinance.com/marches/coura-sene-wave-mobile-money-nos-clients-ont-economise-1-milliard-de-dollars-en-frais-de-transaction_66009": {
     "date": "2026-11-30",
     "title": "Coura Sène (Wave mobile money) : ‘’Nos clients ont économisé 1 milliard de dollars en frais de transaction’’"
-  },
-  "u:https://www.sikafinance.com/marches/cybersecurite-en-afrique-200-000-postes-vacants-sous-la-pression-des-cybercriminels_64979": {
-    "date": "2026-10-16",
-    "title": "Cybersécurité en Afrique : 200 000 postes vacants sous la pression des cybercriminels"
   },
   "u:https://www.sikafinance.com/marches/cybersecurite-lia-et-le-cloud-en-tete-des-priorites-confiees-aux-fournisseurs-de-services-manages_65753": {
     "date": "2026-11-17",
@@ -2099,10 +2059,6 @@
     "date": "2026-11-27",
     "title": "Nigeria : La raffinerie Dangote fera son entrée à la Bourse de Lagos le 1er décembre"
   },
-  "u:https://www.sikafinance.com/marches/nigeria-linflation-ralentit-a-15-en-septembre-2026_64984": {
-    "date": "2026-10-16",
-    "title": "Nigeria : L’inflation ralentit à 15 % en septembre 2026"
-  },
   "u:https://www.sikafinance.com/marches/nsia-banque-cote-divoire-consolide-ses-revenus-et-renforce-ses-fonds-propres-au-premier-semestre-2026_65253": {
     "date": "2026-10-27",
     "title": "NSIA Banque Côte d’Ivoire consolide ses revenus et renforce ses fonds propres au premier semestre 2026"
@@ -2134,10 +2090,6 @@
   "u:https://www.sikafinance.com/marches/schneider-electric-presente-l-intelligence-energetique-au-sirexe-2026_65757": {
     "date": "2026-11-17",
     "title": "Schneider Electric présente l'intelligence énergétique au SIREXE 2026"
-  },
-  "u:https://www.sikafinance.com/marches/senegal-338-milliards-fcfa-mobilises-grace-au-deuxieme-emprunt-obligataire-de-lannee_64964": {
-    "date": "2026-10-16",
-    "title": "Sénégal : 338 milliards FCFA mobilisés grâce au deuxième emprunt obligataire de l’année"
   },
   "u:https://www.sikafinance.com/marches/senegal-moodys-abaisse-la-dette-exterieure-a-ca-et-anticipe-jusqua-65-de-pertes-pour-les-creanciers_65362": {
     "date": "2026-11-02",
