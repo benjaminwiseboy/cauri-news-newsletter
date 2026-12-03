@@ -1,12 +1,4 @@
 {
-  "u:http://fr.africanews.com/2026/10/16/afrique-du-sud-un-pere-et-son-fils-sauvent-des-colonies-dabeilles-sauvages": {
-    "date": "2026-10-19",
-    "title": "Afrique du Sud : un père et son fils sauvent des colonies d’abeilles sauvages"
-  },
-  "u:http://fr.africanews.com/2026/10/16/lafrique-compte-desormais-plus-de-catholiques-que-leurope-selon-le-vatican": {
-    "date": "2026-10-19",
-    "title": "L’Afrique compte désormais plus de catholiques que l’Europe, selon le Vatican"
-  },
   "u:http://fr.africanews.com/2026/10/23/afrique-du-sud-des-hommes-courent-pour-sensibiliser-au-cancer-de-la-prostate": {
     "date": "2026-10-26",
     "title": "Afrique du Sud : des hommes courent pour sensibiliser au cancer de la prostate"
@@ -199,6 +191,22 @@
     "date": "2026-11-30",
     "title": "Guinée-Bissau : le report des élections suscite l'incompréhension"
   },
+  "u:http://fr.africanews.com/2026/12/02/etats-unis-le-pdg-de-nvidia-jensen-huang-nie-la-vente-des-puces-sous-embargo": {
+    "date": "2026-12-04",
+    "title": "USA : Jensen Huang nie toute vente officielle de puces Nvidia à la Chine"
+  },
+  "u:http://fr.africanews.com/2026/12/03/arret-sur-images-du-3-decembre-2026-hakimi-grand-vainqueur-des-caf-awards": {
+    "date": "2026-12-04",
+    "title": "Arrêt sur images du 3 décembre 2026 : Hakimi grand vainqueur des CAF Awards"
+  },
+  "u:http://fr.africanews.com/2026/12/03/nombre-record-darrivees-de-migrants-aux-iles-canaries-en-novembre": {
+    "date": "2026-12-04",
+    "title": "Nombre record d’arrivées de migrants africains aux Canaries en novembre"
+  },
+  "u:http://fr.africanews.com/2026/12/03/soudan-du-sud-lopposition-menace-de-boycotter-les-elections-generales": {
+    "date": "2026-12-04",
+    "title": "Soudan du Sud : l’opposition menace de boycotter les élections générales"
+  },
   "u:https://africancapitalmarketsnews.com/banque-du-caire-share-sale-boosted-to-45-to-meet-demand": {
     "date": "2026-10-26",
     "title": "Banque du Caire share sale boosted to 45% to meet demand"
@@ -271,10 +279,6 @@
     "date": "2026-11-16",
     "title": "How mesh-grids could close Nigeria’s rural electricity gap"
   },
-  "u:https://businessday.ng/energy/article/iea-speeds-diesel-releases-as-supply-shortages-persist": {
-    "date": "2026-10-19",
-    "title": "IEA speeds diesel releases as supply shortages persist"
-  },
   "u:https://businessday.ng/energy/article/tinubu-bets-n1-23trn-debt-payment-can-revive-nigerias-power-sector": {
     "date": "2026-11-16",
     "title": "Tinubu bets N1.23trn debt payment can revive Nigeria’s power sector"
@@ -303,9 +307,21 @@
     "date": "2026-10-23",
     "title": "Cameroun : AFG Bank décroche 26 milliards FCFA auprès de la BAD pour financer le commerce extérieur"
   },
+  "u:https://ecomatin.net/cameroun-le-fisc-veut-surveiller-le-train-de-vie-des-contribuables-sur-les-reseaux-sociaux": {
+    "date": "2026-12-04",
+    "title": "Cameroun : le fisc veut surveiller le train de vie des contribuables sur les réseaux sociaux"
+  },
+  "u:https://ecomatin.net/cameroun-le-mais-importe-va-perdre-un-avantage-douanier-vieux-de-20-ans": {
+    "date": "2026-12-04",
+    "title": "Cameroun : le maïs importé va perdre un avantage douanier vieux de 20 ans"
+  },
   "u:https://ecomatin.net/cameroun-le-projet-de-brasserie-krieger-brewery-franchit-letape-des-audiences-publiques": {
     "date": "2026-10-23",
     "title": "Cameroun : le projet de brasserie Krieger Brewery franchit l’étape des audiences publiques"
+  },
+  "u:https://ecomatin.net/congo-la-hausse-du-dollar-et-dautres-devises-alourdit-la-dette-publique-de-pres-de-52-milliards-fcfa-en-un-mois": {
+    "date": "2026-12-04",
+    "title": "Congo : la hausse du dollar et d’autres devises alourdit la dette publique de près de 52 milliards FCFA en un mois"
   },
   "u:https://ecomatin.net/dette-publique-la-centrafrique-lance-une-nouvelle-offre-de-rachat-de-75-milliards-fcfa-apres-un-premier-essai-decevant": {
     "date": "2026-10-20",
@@ -354,14 +370,6 @@
   "u:https://ecomatin.net/transport-aerien-air-france-va-augmenter-de-pres-de-70-son-offre-vers-malabo": {
     "date": "2026-10-23",
     "title": "Transport aérien : Air France va augmenter de près de 70 % son offre vers Malabo"
-  },
-  "u:https://fr.allafrica.com/stories/202610170208.html": {
-    "date": "2026-10-19",
-    "title": "Cote d'Ivoire: '7.5 KM de C&#xf4;te d'Ivoire' - Victor Yapobi Jr veut f&#xe9;d&#xe9;rer les entreprises autour du sport"
-  },
-  "u:https://fr.allafrica.com/stories/202610180040.html": {
-    "date": "2026-10-19",
-    "title": "Afrique de l'Ouest: La CEDEAO et l'AES annoncent des groupes de travail conjoints pr&#xe9;paratoires d'un accord-cadre de coop&#xe9;ration"
   },
   "u:https://fr.allafrica.com/stories/202610190633.html": {
     "date": "2026-10-20",
@@ -827,6 +835,18 @@
     "date": "2026-12-03",
     "title": "Afrique: CAF Awards 2026 - Duel Maroc-S&#xe9;n&#xe9;gal pour le titre de meilleur joueur africain"
   },
+  "u:https://fr.allafrica.com/stories/202612030185.html": {
+    "date": "2026-12-04",
+    "title": "Afrique de l'Ouest: C&#xe9;d&#xe9;ao - Suite &#xe0; des contributions impay&#xe9;es, l'organisation face &#xe0; un mur financier"
+  },
+  "u:https://fr.allafrica.com/stories/202612030312.html": {
+    "date": "2026-12-04",
+    "title": "Afrique de l'Ouest: BCEAO - Le taux directeur maintenu inchang&#xe9; &#xe0; 3%"
+  },
+  "u:https://fr.allafrica.com/stories/202612030313.html": {
+    "date": "2026-12-04",
+    "title": "S&#xe9;n&#xe9;gal: Projet GTA - Plus de 1 200 milliards FCFA inject&#xe9;s dans les &#xe9;conomies s&#xe9;n&#xe9;galaise et mauritanienne entre 2018 et 2025"
+  },
   "u:https://fr.apanews.net/business/air-burkina-reprend-libreville": {
     "date": "2026-11-23",
     "title": "Air Burkina reprend sur Libreville"
@@ -947,10 +967,6 @@
     "date": "2026-11-26",
     "title": "Industrie de défense : le roi Mohammed VI préside la signature de deux conventions-cadres, près de 22 Mrds de dirhams mobilisés"
   },
-  "u:https://fr.apanews.net/security/kayes-reconstitue-ses-stocks-de-gasoil-sur-le-corridor-senegalais": {
-    "date": "2026-10-19",
-    "title": "Kayes reconstitue ses stocks de gasoil sur le corridor sénégalais"
-  },
   "u:https://fr.apanews.net/security/maroc-le-gouvernement-suspend-provisoirement-de-nouvelles-autorisations-dexportation-de-legumes": {
     "date": "2026-11-13",
     "title": "Maroc : Le gouvernement suspend provisoirement de nouvelles autorisations d’exportation de légumes"
@@ -978,10 +994,6 @@
   "u:https://fr.apanews.net/society/le-roi-mohammed-vi-examine-lavancement-de-nador-west-med-et-de-tanger-med-3": {
     "date": "2026-10-29",
     "title": "Le roi Mohammed VI examine l’avancement de Nador West Med et de Tanger Med 3"
-  },
-  "u:https://fr.apanews.net/society/maroc-adoption-en-conseil-des-ministres-du-plf-2027": {
-    "date": "2026-10-19",
-    "title": "Maroc: Adoption en Conseil des ministres du PLF 2027"
   },
   "u:https://fr.apanews.net/society/maroc-le-plf-2027-adopte-par-la-chambre-des-representants": {
     "date": "2026-11-16",
@@ -1018,10 +1030,6 @@
   "u:https://fr.apanews.net/society/waffest-2026-la-gambie-conserve-son-titre-de-championne-du-riz-jollof": {
     "date": "2026-10-22",
     "title": "WAFFEST 2026 : la Gambie conserve son titre de championne du riz jollof"
-  },
-  "u:https://nairametrics.com/2026/10/16/brent-hits-110-as-global-oil-fears-threaten-nigerias-petrol-price-relief": {
-    "date": "2026-10-19",
-    "title": "Brent hits $110 as global oil fears threaten Nigeria’s petrol price relief"
   },
   "u:https://nairametrics.com/2026/10/24/nigerian-bonny-light-hits-115-a-barrel-as-strait-of-hormuz-attacks-surge": {
     "date": "2026-10-26",
@@ -1139,10 +1147,6 @@
     "date": "2026-11-23",
     "title": "Afreximbank’s CANEX Creations Inc. completes a strategic equity investment in Afrobeats star D’Banj’s C.R.E.A.M. Platform"
   },
-  "u:https://www.afreximbank.com/afreximbanks-zimbabwe-country-brief-explores-the-countrys-critical-mineral-advantage-and-reform-driven-economic-outlook": {
-    "date": "2026-10-19",
-    "title": "Afreximbank’s Zimbabwe Country Brief explores the country’s Critical Mineral advantage and reform-driven economic outlook"
-  },
   "u:https://www.afreximbank.com/sixth-african-sub-sovereign-governments-network-afsnet-investment-conference": {
     "date": "2026-11-17",
     "title": "SIXTH AFRICAN SUB-SOVEREIGN GOVERNMENTS NETWORK (AfSNET) INVESTMENT CONFERENCE"
@@ -1202,6 +1206,18 @@
   "u:https://www.agenceecofin.com/actualites-finance/0311-143062-bgfi-holding-cloture-sa-levee-de-fonds-regionale-avec-une-sursouscription": {
     "date": "2026-11-04",
     "title": "BGFI Holding clôture sa levée de fonds régionale avec une sursouscription"
+  },
+  "u:https://www.agenceecofin.com/actualites-finance/0312-144039-le-mali-recherche-132-millions-sur-le-marche-regional-pour-financer-la-filiere-coton": {
+    "date": "2026-12-04",
+    "title": "Le Mali recherche 132 millions $ sur le marché régional pour financer la filière coton"
+  },
+  "u:https://www.agenceecofin.com/actualites-finance/0312-144042-maroc-la-berd-approuve-un-pret-de-135-millions-pour-une-usine-de-carburant-aerien-durable": {
+    "date": "2026-12-04",
+    "title": "Maroc : la BERD approuve un prêt de 135 millions $ pour une usine de carburant aérien durable"
+  },
+  "u:https://www.agenceecofin.com/actualites-finance/0312-144048-burkina-faso-fidelis-finance-obtient-son-agrement-bancaire-et-devient-accordbank": {
+    "date": "2026-12-04",
+    "title": "Burkina Faso : Fidelis Finance obtient son agrément bancaire et devient AccordBank"
   },
   "u:https://www.agenceecofin.com/actualites-finance/0411-143088-congo-pres-de-674-4-millions-de-recettes-d-exportation-non-rapatries-au-1er-trimestre-2025": {
     "date": "2026-11-05",
@@ -1266,10 +1282,6 @@
   "u:https://www.agenceecofin.com/actualites-finance/1711-143511-afg-holding-prevoit-de-mobiliser-25-millions-aupres-de-bluepeak-pour-ses-banques": {
     "date": "2026-11-18",
     "title": "AFG Holding prévoit de mobiliser 25 millions $ auprès de BluePeak pour ses banques"
-  },
-  "u:https://www.agenceecofin.com/actualites-finance/1810-142526-vista-bank-lance-officiellement-sa-filiale-francaise-et-envisage-des-debouches-en-asie": {
-    "date": "2026-10-19",
-    "title": "Vista Bank lance officiellement sa filiale française et envisage des débouchés en Asie"
   },
   "u:https://www.agenceecofin.com/actualites-finance/1811-143549-bvmac-8-obligations-sur-32-ont-ete-echangees-au-premier-semestre-2026": {
     "date": "2026-11-19",
@@ -1567,6 +1579,10 @@
     "date": "2026-11-04",
     "title": "Cameroun-ONU : 657 milliards de FCFA manquent pour financer le cadre 2027-2031"
   },
+  "u:https://www.agenceecofin.com/actualites/0312-144032-kenya-le-gouvernement-prevoit-100-000-stages-publics-pour-faciliter-l-insertion-des-jeunes-diplomes": {
+    "date": "2026-12-04",
+    "title": "Kenya : le gouvernement prévoit 100 000 stages publics pour faciliter l’insertion des jeunes diplômés"
+  },
   "u:https://www.agenceecofin.com/actualites/0411-143103-corridor-abidjan-lagos-la-mise-en-uvre-s-accelere-avec-l-operationnalisation-de-l-alcoma": {
     "date": "2026-11-05",
     "title": "Corridor Abidjan-Lagos : la mise en œuvre s’accélère avec l’opérationnalisation de l’ALCoMA"
@@ -1631,17 +1647,9 @@
     "date": "2026-11-16",
     "title": "Prix de la bauxite : la Guinée veut faire de l’indice GBX une référence pour les contrats"
   },
-  "u:https://www.agenceecofin.com/actualites/1610-142510-uemoa-la-banque-mondiale-table-sur-une-croissance-de-5-7-en-2027-et-2028": {
-    "date": "2026-10-19",
-    "title": "UEMOA : la Banque mondiale table sur une croissance de 5,7 % en 2027 et 2028"
-  },
   "u:https://www.agenceecofin.com/actualites/1611-143444-agroalimentaire-apres-le-sucre-dangote-envisage-d-investir-dans-le-cacao-au-ghana": {
     "date": "2026-11-17",
     "title": "Agroalimentaire : après le sucre, Dangote envisage d’investir dans le cacao au Ghana"
-  },
-  "u:https://www.agenceecofin.com/actualites/1710-142513-cap-vert-la-badea-prevoit-une-facilite-de-31-2-millions-pour-financer-le-commerce": {
-    "date": "2026-10-19",
-    "title": "Cap-Vert : la BADEA prévoit une facilité de 31,2 millions $ pour financer le commerce"
   },
   "u:https://www.agenceecofin.com/actualites/1711-143489-le-rwanda-et-le-cambodge-veulent-faciliter-les-transactions-financieres-entre-leurs-marches": {
     "date": "2026-11-18",
@@ -1795,6 +1803,10 @@
     "date": "2026-12-03",
     "title": "Côte d’Ivoire-AIP/L’OIC renforce les capacités des douaniers sur l’utilisation du bordereau de suivi des cargaisons à San Pedro"
   },
+  "u:https://www.aip.ci/cote-divoire-aip-numerique-20-femmes-beneficient-de-financements-pour-lancer-leurs-activites-entrepreneuriales": {
+    "date": "2026-12-04",
+    "title": "Côte d’Ivoire-AIP/ Numérique : 20 femmes bénéficient de financements pour lancer leurs activités entrepreneuriales"
+  },
   "u:https://www.aip.ci/cote-divoire-aip-sietta-2026-des-perspectives-dinvestissements-de-45-milliards-fcfa-annoncees-dans-la-filiere-anacarde": {
     "date": "2026-11-30",
     "title": "Côte d’Ivoire-AIP/ SIETTA 2026: Des perspectives d’investissements de 45 milliards FCFA annoncées dans la filière anacarde"
@@ -1931,10 +1943,6 @@
     "date": "2026-11-16",
     "title": "BRVM : Le marché marque un arrêt, Vivo Energy CI s'illustre à contre-courant"
   },
-  "u:https://www.sikafinance.com/marches/brvm-le-marche-perd-pied-face-a-23-valeurs-en-repli_65012": {
-    "date": "2026-10-19",
-    "title": "BRVM : Le marché perd pied face à 23 valeurs en repli"
-  },
   "u:https://www.sikafinance.com/marches/brvm-les-investisseurs-engagent-plus-de-5-milliards-fcfa-dans-un-marche-en-repli_65094": {
     "date": "2026-10-21",
     "title": "BRVM : Les investisseurs engagent plus de 5 milliards FCFA dans un marché en repli"
@@ -2015,18 +2023,6 @@
     "date": "2026-10-22",
     "title": "Côte d’Ivoire : AG CONSULTING veut accroître la compétitivité des entreprises via son offre en Intelligence Économique"
   },
-  "u:https://www.sikafinance.com/marches/cote-divoire-agra-lance-a-abidjan-value4her-pour-connecter-les-entreprises-feminines-aux-financements-et-aux-marches_65017": {
-    "date": "2026-10-19",
-    "title": "Côte d’Ivoire : AGRA lance à Abidjan VALUE4HER pour connecter les entreprises féminines aux financements et aux marchés"
-  },
-  "u:https://www.sikafinance.com/marches/cote-divoire-le-fonds-de-lopep-prevoit-jusqua-500-millions-de-dollars-de-financements-sur-2026-2029_65013": {
-    "date": "2026-10-19",
-    "title": "Côte d’Ivoire : Le Fonds de l’OPEP prévoit jusqu’à 500 millions de dollars de financements sur 2026-2029"
-  },
-  "u:https://www.sikafinance.com/marches/cote-divoire-le-pib-progresse-a-12-730-milliards-fcfa-au-2e-trimestre-porte-par-le-dynamisme-des-services_65005": {
-    "date": "2026-10-19",
-    "title": "Côte d’Ivoire : Le PIB progresse à 12 730 milliards FCFA au 2e trimestre, porté par le dynamisme des services"
-  },
   "u:https://www.sikafinance.com/marches/cote-divoire-le-riz-et-le-poisson-ont-coute-pres-de-1-260-milliards-fcfa-dimportation-en-2025_65762": {
     "date": "2026-11-17",
     "title": "Côte d’Ivoire : Le riz et le poisson ont coûté près de 1 260 milliards FCFA d’importation en 2025"
@@ -2087,10 +2083,6 @@
     "date": "2026-10-26",
     "title": "La BAD et UK Export Finance s’allient pour cofinancer des projets en Afrique"
   },
-  "u:https://www.sikafinance.com/marches/larcop-et-le-conseil-detat-renforcent-leur-collaboration-institutionnelle-pour-la-securite-juridique-des-marches-publics_65008": {
-    "date": "2026-10-19",
-    "title": "L’Arcop et le conseil d’Etat renforcent leur collaboration institutionnelle pour la sécurité juridique des marchés publics"
-  },
   "u:https://www.sikafinance.com/marches/le-fisc-ivoirien-mobilise-pres-de-4-500-milliards-fcfa-entre-janvier-et-septembre-2026_65290": {
     "date": "2026-10-28",
     "title": "Le fisc ivoirien mobilise près de 4 500 milliards FCFA entre janvier et septembre 2026"
@@ -2118,6 +2110,10 @@
   "u:https://www.sikafinance.com/marches/mediterrania-capital-partners-investit-dans-afg-assurances-pole-assurance-datlantic-group-pour-accompagner-son-expansion-en-afrique-francophone_65429": {
     "date": "2026-11-03",
     "title": "Mediterrania Capital Partners investit dans AFG Assurances, pôle assurance d’Atlantic Group, pour accompagner son expansion en Afrique francophone"
+  },
+  "u:https://www.sikafinance.com/marches/niger-le-fmi-debloque-33-millions-usd-et-prepare-un-nouveau-programme-de-203-millions-usd_66106": {
+    "date": "2026-12-04",
+    "title": "Niger : Le FMI débloque 33 millions USD et prépare un nouveau programme de 203 millions USD"
   },
   "u:https://www.sikafinance.com/marches/nigeria-dangote-cement-annonce-un-benefice-de-plus-de-245-millions-usd-au-3e-trimestre-en-hausse-de-51_65319": {
     "date": "2026-10-29",
@@ -2194,6 +2190,10 @@
   "u:https://www.sikafinance.com/marches/telecoms-la-cote-divoire-confirme-sa-dynamique-avec-368-milliards-fcfa-de-revenus-trimestriels_65243": {
     "date": "2026-10-27",
     "title": "Télécoms : La Côte d’Ivoire confirme sa dynamique avec 368 milliards FCFA de revenus trimestriels"
+  },
+  "u:https://www.sikafinance.com/marches/togo-la-boad-injecte-45-milliards-fcfa-supplementaires-dans-la-mecanisation-et-lirrigation-agricoles_66109": {
+    "date": "2026-12-04",
+    "title": "Togo : La BOAD injecte 45 milliards FCFA supplémentaires dans la mécanisation et l’irrigation agricoles"
   },
   "u:https://www.sikafinance.com/marches/togo-le-budget-2027-en-baisse-de-2-5-a-2-684-milliards-fcfa_65224": {
     "date": "2026-10-26",
