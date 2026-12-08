@@ -39,7 +39,15 @@ OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1"
 # politique/faits divers — à surveiller sur 03_selection.json après ce changement.
 MODEL_QUALIFY = os.environ.get("MODEL_QUALIFY", "anthropic/claude-sonnet-4.6")
 MODEL_SELECT = os.environ.get("MODEL_SELECT", "google/gemini-2.5-flash-lite")
-MODEL_WRITE = os.environ.get("MODEL_WRITE", "anthropic/claude-sonnet-4.6")
+MODEL_WRITE = os.environ.get("MODEL_WRITE", "anthropic/claude-sonnet-5.5")
+# Modèles qui refusent une température non par défaut et réfléchissent avant de répondre.
+FIXED_SAMPLING_MODEL_PREFIXES = ("anthropic/claude-sonnet-5", "anthropic/claude-opus-5",
+                                 "anthropic/claude-haiku-5", "anthropic/claude-fable")
+# Profondeur de réflexion de la rédaction sur ces modèles (low/medium/high). La réflexion
+# est facturée au prix de la sortie. Test du 2026-12-08 (numéro du 7/12, Sonnet 5.5) :
+#   low    → 0,141 $, mais sigles non expliqués (consigne de la charte sautée) ;
+#   medium → 0,176 $, charte respectée (≈ 15-20 % moins cher que Sonnet 4.6).
+WRITE_REASONING_EFFORT = os.environ.get("WRITE_REASONING_EFFORT") or "medium"
 
 # --- Ghost ---
 GHOST_URL = os.environ.get("GHOST_URL", "").rstrip("/")

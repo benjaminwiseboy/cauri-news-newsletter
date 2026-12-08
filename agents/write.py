@@ -229,7 +229,8 @@ def _generate(system: str, user: str, day: str) -> tuple[dict, str]:
     day_dir.mkdir(parents=True, exist_ok=True)
     for attempt in range(1, WRITE_ATTEMPTS + 1):
         try:
-            raw = complete_text(config.MODEL_WRITE, system, user, temperature=0.7)
+            raw = complete_text(config.MODEL_WRITE, system, user, temperature=0.7,
+                                reasoning_effort=config.WRITE_REASONING_EFFORT)
         except Exception as e:  # erreur réseau/API : on retente aussi
             print(f"[write] tentative {attempt}/{WRITE_ATTEMPTS} : erreur API ({e})")
             continue
@@ -238,6 +239,13 @@ def _generate(system: str, user: str, day: str) -> tuple[dict, str]:
         html = _extract_html(html_part)
         low = html.lower()
         if "<body" in low and "</html>" in low:
+            u = llm.last_usage
+            if u is not None:
+                details = getattr(u, "completion_tokens_details", None)
+                reasoning = getattr(details, "reasoning_tokens", None) or 0
+                print(f"[write] {config.MODEL_WRITE} : {u.prompt_tokens} tok in / "
+                      f"{u.completion_tokens} tok out (dont {reasoning} de réflexion)"
+                      f" — {float(getattr(u, 'cost', None) or 0):.4f} $")
             return meta, html
         print(f"[write] tentative {attempt}/{WRITE_ATTEMPTS} : HTML invalide "
               f"(finish_reason={llm.last_finish_reason}, {len(raw)} caractères, "

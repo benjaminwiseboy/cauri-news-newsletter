@@ -42,24 +42,45 @@ def client() -> OpenAI:
 # Raison de fin du dernier appel texte ("stop", "length", "error"…) — diagnostic des
 # sorties invalides (troncature, erreur fournisseur renvoyée en 200 avec contenu vide).
 last_finish_reason: str | None = None
+# Consommation du dernier appel texte (tokens entrée/sortie/réflexion, coût) — pour les logs.
+last_usage = None
+
+
+def _fixed_sampling(model: str) -> bool:
+    """Modèles Claude récents (Sonnet/Opus/Haiku 5.x, Fable) : ils refusent toute
+    température non par défaut (erreur 400) et réfléchissent avant de répondre —
+    on règle alors la profondeur de réflexion (effort) au lieu de la température."""
+    return model.startswith(config.FIXED_SAMPLING_MODEL_PREFIXES)
+
+
+def _sampling_kwargs(model: str, temperature: float, reasoning_effort: str | None) -> dict:
+    body = {"usage": {"include": True}}  # OpenRouter renvoie le coût réel dans usage.cost
+    if not _fixed_sampling(model):
+        return {"temperature": temperature, "extra_body": body}
+    if reasoning_effort:
+        # Paramètre unifié OpenRouter : réflexion réduite = moins de tokens facturés.
+        body["reasoning"] = {"effort": reasoning_effort}
+    return {"extra_body": body}
 
 
 def complete_text(model: str, system: str, user: str, temperature: float = 0.7,
-                  max_tokens: int = 16000) -> str:
+                  max_tokens: int = 16000, reasoning_effort: str | None = None) -> str:
     """Appel texte libre (utilisé pour la rédaction HTML).
 
     max_tokens explicite : un numéro complet fait ~6k tokens ; sans plafond fixé,
-    certains fournisseurs OpenRouter appliquent un défaut bas qui tronque le HTML."""
-    global last_finish_reason
+    certains fournisseurs OpenRouter appliquent un défaut bas qui tronque le HTML.
+    `temperature` est ignorée et `reasoning_effort` appliqué pour les modèles Claude 5.x."""
+    global last_finish_reason, last_usage
     resp = client().chat.completions.create(
         model=model,
-        temperature=temperature,
         max_tokens=max_tokens,
         messages=[
             {"role": "system", "content": system},
             {"role": "user", "content": user},
         ],
+        **_sampling_kwargs(model, temperature, reasoning_effort),
     )
+    last_usage = getattr(resp, "usage", None)
     if not resp.choices:  # erreur fournisseur renvoyée sans choix
         last_finish_reason = "no_choices"
         return ""
@@ -87,9 +108,9 @@ def complete_json(
     for attempt in range(retries + 1):
         resp = client().chat.completions.create(
             model=model,
-            temperature=temperature,
             response_format={"type": "json_object"},
             messages=messages,
+            **_sampling_kwargs(model, temperature, None),
         )
         raw = _strip_fences(resp.choices[0].message.content or "")
         try:
