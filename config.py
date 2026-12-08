@@ -79,6 +79,11 @@ MONDAY_LOOKBACK_DAYS = int(os.environ.get("MONDAY_LOOKBACK_DAYS", "3"))
 # En mode strict, une actu sans date exploitable est ÉCARTÉE (garantit "seulement J-1").
 # Mets STRICT_FRESHNESS=false pour conserver les sources HTML non datées.
 STRICT_FRESHNESS = os.environ.get("STRICT_FRESHNESS", "true").lower() == "true"
+# Élargissement automatique : si moins de MIN_FRESH_ITEMS actus fraîches et inédites
+# (un jour normal en compte 120 à 210), la fenêtre recule d'un jour, jusqu'à
+# MAX_EXTRA_LOOKBACK_DAYS jours de plus.
+MIN_FRESH_ITEMS = int(os.environ.get("MIN_FRESH_ITEMS", "60"))
+MAX_EXTRA_LOOKBACK_DAYS = int(os.environ.get("MAX_EXTRA_LOOKBACK_DAYS", "2"))
 # Sources exemptées du filtre de fraîcheur (stats annuelles, non datées au jour).
 FRESHNESS_EXEMPT_SOURCES = {"worldbank"}
 

@@ -35,21 +35,39 @@ def main() -> int:
     parser.add_argument("--test", action="store_true",
                          help="Slug/titre préfixés [TEST], et la mémoire anti-répétition "
                               "(history.json/topics.json) n'est PAS mise à jour.")
+    parser.add_argument("--force", action="store_true",
+                         help="Régénère même si l'édition existe déjà sur Ghost "
+                              "(écrase le brouillon existant).")
     args = parser.parse_args()
 
     day = args.date
     day_dir = config.OUT_DIR / day
     print(f"=== Newsletter BRVM — édition {day} ===")
 
+    # 0. Anti-doublon : deux déclencheurs (cron-job.org + cron GitHub de secours) peuvent
+    # lancer la même édition. Si elle est déjà sur Ghost, on s'arrête AVANT tout appel LLM
+    # (pas de tokens dépensés, et le brouillon — éventuellement retouché — n'est pas écrasé).
+    if not (args.no_publish or args.test or args.force):
+        if publish.edition_exists(f"cauri-news-{day}"):
+            print(f"[run] l'édition {day} existe déjà sur Ghost — rien à faire "
+                  f"(--force pour régénérer).")
+            return 0
+
     # 1. Scrape (hors LLM)
     scraped = scrape.run(day)
 
-    # 1b. Fraîcheur : ne garder que les actus de la veille (fenêtre [J-lookback, J[).
-    scraped.items = filter_fresh(scraped.items, day)
-
-    # 1c. Anti-répétition : écarter ce qui a déjà servi dans un numéro précédent.
+    # 1b/1c. Fraîcheur (fenêtre [J-lookback, J[) puis anti-répétition (déjà servi dans un
+    # numéro précédent). Si la matière est trop maigre (run déclenché très tôt, jour creux),
+    # on élargit la fenêtre d'un jour, jusqu'à MAX_EXTRA_LOOKBACK_DAYS, plutôt que de
+    # rédiger un numéro à rubriques vides — ça ne coûte aucun token (avant tout appel LLM).
     history = History.load()
-    scraped.items = history.filter_unseen(scraped.items, day)
+    all_items = scraped.items
+    for extra in range(config.MAX_EXTRA_LOOKBACK_DAYS + 1):
+        scraped.items = history.filter_unseen(filter_fresh(all_items, day, extra_days=extra), day)
+        if len(scraped.items) >= config.MIN_FRESH_ITEMS or extra == config.MAX_EXTRA_LOOKBACK_DAYS:
+            break
+        print(f"[freshness] seulement {len(scraped.items)} actus inédites "
+              f"(< {config.MIN_FRESH_ITEMS}) — fenêtre élargie d'un jour")
     avoid_recent_topics = history.recent_titles(day)
     _save(day_dir, "01_scrape.json", scraped.model_dump_json(indent=2))
 
@@ -72,6 +90,18 @@ def main() -> int:
     selection = select.run(scraped, qualified, avoid_lecons=avoid_lecons,
                            avoid_recent_topics=avoid_recent_topics)
     _save(day_dir, "03_selection.json", selection.model_dump_json(indent=2))
+
+    # 3b. Garde avant rédaction : sans aucun candidat "Hot news", le rédacteur reçoit une
+    # commande impossible et renvoie souvent autre chose qu'un numéro (cause de l'échec du
+    # 2026-12-08). On s'arrête ici, sans dépenser l'appel de rédaction (~0,15 $).
+    filled = {s.section for s in selection.sections if s.candidats}
+    empty = [s for s in ("hot_news", "la_lecon", "sur_le_continent", "sack_afrique", "le_radar")
+             if s not in filled]
+    if empty:
+        print(f"[select] ATTENTION : rubrique(s) sans candidat : {', '.join(empty)}")
+    if "hot_news" not in filled:
+        raise SystemExit("❌ Aucun candidat pour 'Hot news' même après élargissement de la "
+                         "fenêtre — rédaction annulée (aucun token dépensé pour la rédaction).")
 
     # 4a. Brouillon BRUT (draft 1) : infos candidates + score, non formatées — déterministe.
     digest_html = digest.build_digest_html(selection, scraped.items, day)

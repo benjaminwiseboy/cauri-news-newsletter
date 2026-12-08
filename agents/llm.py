@@ -39,16 +39,31 @@ def client() -> OpenAI:
     return _client
 
 
-def complete_text(model: str, system: str, user: str, temperature: float = 0.7) -> str:
-    """Appel texte libre (utilisé pour la rédaction HTML)."""
+# Raison de fin du dernier appel texte ("stop", "length", "error"…) — diagnostic des
+# sorties invalides (troncature, erreur fournisseur renvoyée en 200 avec contenu vide).
+last_finish_reason: str | None = None
+
+
+def complete_text(model: str, system: str, user: str, temperature: float = 0.7,
+                  max_tokens: int = 16000) -> str:
+    """Appel texte libre (utilisé pour la rédaction HTML).
+
+    max_tokens explicite : un numéro complet fait ~6k tokens ; sans plafond fixé,
+    certains fournisseurs OpenRouter appliquent un défaut bas qui tronque le HTML."""
+    global last_finish_reason
     resp = client().chat.completions.create(
         model=model,
         temperature=temperature,
+        max_tokens=max_tokens,
         messages=[
             {"role": "system", "content": system},
             {"role": "user", "content": user},
         ],
     )
+    if not resp.choices:  # erreur fournisseur renvoyée sans choix
+        last_finish_reason = "no_choices"
+        return ""
+    last_finish_reason = resp.choices[0].finish_reason
     return resp.choices[0].message.content or ""
 
 

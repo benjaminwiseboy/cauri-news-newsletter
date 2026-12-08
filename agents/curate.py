@@ -32,9 +32,11 @@ def lookback_days(edition: date) -> int:
     return config.MONDAY_LOOKBACK_DAYS if edition.weekday() == 0 else config.EDITION_LOOKBACK_DAYS
 
 
-def filter_fresh(items: list[ScrapedItem], edition_date: str) -> list[ScrapedItem]:
+def filter_fresh(items: list[ScrapedItem], edition_date: str,
+                 extra_days: int = 0) -> list[ScrapedItem]:
+    """extra_days : jours de recul supplémentaires (élargissement si matière trop maigre)."""
     end = date.fromisoformat(edition_date)                # exclu (pas le jour même)
-    start = end - timedelta(days=lookback_days(end))      # inclus
+    start = end - timedelta(days=lookback_days(end) + extra_days)  # inclus
     kept, dropped = [], 0
     for it in items:
         if it.source in config.FRESHNESS_EXEMPT_SOURCES:

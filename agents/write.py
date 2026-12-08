@@ -11,6 +11,7 @@ import re
 from datetime import date
 
 import config
+from agents import llm
 from agents.llm import complete_text
 from agents.models import ScrapeOutput, SelectOutput, WriteOutput
 
@@ -212,6 +213,40 @@ def _avoid_block(title: str, items: list[str]) -> str:
     return f"\n{title} (NE REPRENDS AUCUN) :\n- " + "\n- ".join(items) if items else ""
 
 
+# 1 essai + 1 seule relance (~0,15 $ l'appel) : la relance ne part QUE si la sortie est
+# cassée ; un jour normal = 1 seul appel.
+WRITE_ATTEMPTS = 2
+
+
+def _generate(system: str, user: str, day: str) -> tuple[dict, str]:
+    """Appelle le rédacteur jusqu'à obtenir un document HTML complet.
+
+    La sortie du modèle est parfois inexploitable de façon aléatoire (contenu vide,
+    HTML tronqué, document sans <body>) alors que le même prompt passe au run suivant
+    (constaté le 2026-12-08). On réessaie donc, et chaque sortie brute est archivée dans
+    out/<date>/ pour pouvoir diagnostiquer après coup depuis l'artefact GitHub Actions."""
+    day_dir = config.OUT_DIR / day
+    day_dir.mkdir(parents=True, exist_ok=True)
+    for attempt in range(1, WRITE_ATTEMPTS + 1):
+        try:
+            raw = complete_text(config.MODEL_WRITE, system, user, temperature=0.7)
+        except Exception as e:  # erreur réseau/API : on retente aussi
+            print(f"[write] tentative {attempt}/{WRITE_ATTEMPTS} : erreur API ({e})")
+            continue
+        (day_dir / f"04_write_raw_{attempt}.txt").write_text(raw, encoding="utf-8")
+        meta, html_part = _parse_meta(raw)
+        html = _extract_html(html_part)
+        low = html.lower()
+        if "<body" in low and "</html>" in low:
+            return meta, html
+        print(f"[write] tentative {attempt}/{WRITE_ATTEMPTS} : HTML invalide "
+              f"(finish_reason={llm.last_finish_reason}, {len(raw)} caractères, "
+              f"<body>={'<body' in low}, </html>={'</html>' in low}) — début : "
+              f"{raw[:150]!r}")
+    raise RuntimeError(f"La rédaction n'a pas renvoyé de document HTML valide "
+                       f"après {WRITE_ATTEMPTS} tentatives.")
+
+
 def run(scraped: ScrapeOutput, selection: SelectOutput,
         avoid_lecons: list[str] | None = None,
         avoid_chiffres: list[str] | None = None,
@@ -341,11 +376,7 @@ def run(scraped: ScrapeOutput, selection: SelectOutput,
         f"IMAGE_SACK: <mots-clés EN ANGLAIS>\n<!DOCTYPE html> … </html>"
     )
 
-    raw = complete_text(config.MODEL_WRITE, system, user, temperature=0.7)
-    meta, html_part = _parse_meta(raw)
-    html = _extract_html(html_part)
-    if "<body" not in html.lower():
-        raise RuntimeError("La rédaction n'a pas renvoyé de document HTML valide.")
+    meta, html = _generate(system, user, scraped.date)
     html = _enforce_style(html, template_html)   # verrouille le CSS (styles non dérivants)
     html = _fix_body(html, date_fr)              # header table + textes soutien (email-safe)
     html, n_removed = _fix_links(html, allowed)  # anti-URL morte

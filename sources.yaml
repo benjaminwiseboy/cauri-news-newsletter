@@ -28,14 +28,16 @@ news:
     type: rss
     url: "https://fr.africanews.com/feed/rss?themes=culture"
     sections: [sack_afrique]
-  - name: africultures
-    type: rss
-    url: "https://africultures.com/feed/"
-    sections: [sack_afrique]
-    # Francophone, culture/cinéma/société africaine — comble le manque de matière
-    # insolite/humaine pour "Sack d'Afrique" (jusqu'ici sous-alimentée, cf. diagnostic
-    # du 2026-07-20 : le pool ne fournissait souvent qu'1 seule actu réelle pour cette
-    # section, forçant select.py à inventer 4 candidats de remplissage sans source).
+  # DÉSACTIVÉE le 2026-12-08 : 403 Forbidden à chaque run (source morte/bloquée).
+  # Réactiver en décommentant si l'URL redevient valide.
+  # - name: africultures
+  #   type: rss
+  #   url: "https://africultures.com/feed/"
+  #   sections: [sack_afrique]
+  #   # Francophone, culture/cinéma/société africaine — comble le manque de matière
+  #   # insolite/humaine pour "Sack d'Afrique" (jusqu'ici sous-alimentée, cf. diagnostic
+  #   # du 2026-07-20 : le pool ne fournissait souvent qu'1 seule actu réelle pour cette
+  #   # section, forçant select.py à inventer 4 candidats de remplissage sans source).
   - name: allafrica_ouest
     type: rss
     url: "https://fr.allafrica.com/tools/headlines/rdf/westafrica/headlines.rdf"
@@ -60,11 +62,13 @@ news:
     type: html
     url: "https://www.brvm.org/fr/marche/avis-et-publications/avis"
     sections: [radar]
-  - name: afreximbank
-    type: html
-    url: "https://www.afreximbank.com/category/press-releases/"
-    sections: [hot_news, sur_le_continent, radar]
-    # Banque panafricaine du commerce extérieur. Dates fiables (<time datetime>).
+  # DÉSACTIVÉE le 2026-12-08 : 404 Not Found à chaque run (source morte/bloquée).
+  # Réactiver en décommentant si l'URL redevient valide.
+  # - name: afreximbank
+  #   type: html
+  #   url: "https://www.afreximbank.com/category/press-releases/"
+  #   sections: [hot_news, sur_le_continent, radar]
+  #   # Banque panafricaine du commerce extérieur. Dates fiables (<time datetime>).
   # Fratmat/CMA Rwanda : dates injectées en JS (absentes du HTML statique) →
   # comme agence_ecofin, items non datés = écartés en STRICT_FRESHNESS. Gardés
   # en best-effort pour le mode non strict / évolution future (fetch 2e niveau).
@@ -122,12 +126,14 @@ news:
     sections: [hot_news, sur_le_continent, radar]
     # Flux RSS officiel publié par le site (voir robots.txt) — remplace l'ancien
     # scraping HTML de la home (rendue en JS, résultat souvent vide).
-  - name: beninwebtv_economie
-    type: rss
-    url: "https://beninwebtv.com/economie/feed/"
-    sections: [hot_news, sur_le_continent, radar]
-    # Francophone, rubrique Économie dédiée (pas le flux général du site, qui
-    # mélange actu people/sport internationale sans rapport avec l'Afrique).
+  # DÉSACTIVÉE le 2026-12-08 : 410 Gone à chaque run (source morte/bloquée).
+  # Réactiver en décommentant si l'URL redevient valide.
+  # - name: beninwebtv_economie
+  #   type: rss
+  #   url: "https://beninwebtv.com/economie/feed/"
+  #   sections: [hot_news, sur_le_continent, radar]
+  #   # Francophone, rubrique Économie dédiée (pas le flux général du site, qui
+  #   # mélange actu people/sport internationale sans rapport avec l'Afrique).
   - name: ecomatin
     type: rss
     url: "https://ecomatin.net/feed.xml"
@@ -159,15 +165,17 @@ news:
     # tort comme paywallée dans la version d'origine du rapport de sources
     # (2026-07-13, jamais revérifiée) : retestée en direct le 2026-07-26, flux
     # RSS complet, aucun mur payant, contenu économique dense et daté.
-  - name: afdb_news
-    type: rss
-    url: "https://www.afdb.org/fr/news-and-events/rss"
-    sections: [hot_news, sur_le_continent, radar]
-    # Francophone, flux RSS officiel de la Banque africaine de développement
-    # (institution financière panafricaine, cofinance des projets UEMOA/BOAD).
-    # Note : /fr/flux-rss n'est qu'une page HTML listant plusieurs flux ; celui-ci
-    # est le flux "actualités" général, extrait de cette page et testé en direct
-    # (items datés, robots.txt Drupal standard sans blocage de bots IA).
+  # DÉSACTIVÉE le 2026-12-08 : 403 Forbidden à chaque run (source morte/bloquée).
+  # Réactiver en décommentant si l'URL redevient valide.
+  # - name: afdb_news
+  #   type: rss
+  #   url: "https://www.afdb.org/fr/news-and-events/rss"
+  #   sections: [hot_news, sur_le_continent, radar]
+  #   # Francophone, flux RSS officiel de la Banque africaine de développement
+  #   # (institution financière panafricaine, cofinance des projets UEMOA/BOAD).
+  #   # Note : /fr/flux-rss n'est qu'une page HTML listant plusieurs flux ; celui-ci
+  #   # est le flux "actualités" général, extrait de cette page et testé en direct
+  #   # (items datés, robots.txt Drupal standard sans blocage de bots IA).
   - name: how_we_made_it_in_africa
     type: rss
     url: "https://www.howwemadeitinafrica.com/feed"

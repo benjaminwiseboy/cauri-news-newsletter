@@ -276,6 +276,19 @@ def _find_existing(base: str, headers: dict, slug: str):
     return None
 
 
+def edition_exists(slug: str) -> bool:
+    """True si un post Ghost porte déjà ce slug (anti-doublon entre déclencheurs).
+    En cas d'erreur Ghost (réseau, clé absente…), renvoie False : mieux vaut générer
+    le numéro que de le sauter à tort."""
+    try:
+        url = config.require("GHOST_URL", config.GHOST_URL)
+        admin_key = config.require("GHOST_ADMIN_KEY", config.GHOST_ADMIN_KEY)
+        return _find_existing(f"{url}/ghost/api/admin", _headers(admin_key), slug) is not None
+    except Exception as e:
+        print(f"[publish] vérification anti-doublon impossible ({e}) — on continue")
+        return False
+
+
 def _upsert(url: str, admin_key: str, slug: str, fields: dict, status: str) -> str:
     """POST ou PUT idempotent (par slug) d'un post Ghost déjà construit (title/slug/lexical/...)."""
     base = f"{url}/ghost/api/admin"
