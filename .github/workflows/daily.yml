@@ -3,13 +3,16 @@ name: Newsletter BRVM quotidienne
 on:
   schedule:
     # DÉCLENCHEUR PRINCIPAL = cron-job.org (ponctuel, fuseau Europe/Paris) : il appelle
-    # l'API GitHub (workflow_dispatch) du dimanche au jeudi à 16h00 Paris.
+    # l'API GitHub (workflow_dispatch) du dimanche au jeudi à 19h00 Paris.
     # Le cron GitHub ci-dessous n'est qu'un FILET DE SÉCURITÉ si cron-job.org rate un jour :
     # le cron GitHub gratuit subit des retards de 8 à 22 h (constatés en déc. 2026), on le
     # place donc après l'heure normale. S'il tombe alors que l'édition existe déjà sur Ghost,
     # run.py s'arrête aussitôt (anti-doublon, aucun token dépensé).
-    # 18:16 UTC = 19:16 Paris (hiver) / 20:16 (été). Minute :16 = hors pic des heures rondes.
-    - cron: "16 18 * * 0-4"
+    # 21:16 UTC = 22:16 Paris (hiver) / 23:16 (été) : ~3 h après cron-job.org, pour ne
+    # jamais chevaucher le run principal (~5 min). Minute :16 = hors pic des heures rondes.
+    # Même très en retard (lendemain matin), la date d'édition reste juste (run avant midi
+    # Paris = édition du jour).
+    - cron: "16 21 * * 0-4"
   workflow_dispatch:          # permet de lancer à la main depuis l'onglet Actions
     inputs:
       no_publish:
@@ -32,7 +35,7 @@ permissions:
 jobs:
   build-and-publish:
     runs-on: ubuntu-latest
-    # 30 min : la rédaction peut être retentée jusqu'à 3 fois (~1,5 à 4 min chacune).
+    # 30 min : marge pour la relance éventuelle de la rédaction (~1,5 à 4 min par appel).
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
