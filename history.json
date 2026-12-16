@@ -251,9 +251,29 @@
     "date": "2026-12-15",
     "title": "Somali Airlines reprend ses vols 35 ans après le début de la guerre civile"
   },
+  "u:http://fr.africanews.com/2026/12/15/afrique-du-sud-le-grand-prix-des-voitures-en-fil-de-fer-vaut-un-emmy-a-philipstown": {
+    "date": "2026-12-17",
+    "title": "Afrique du Sud : la fierté après l'Emmy Award pour \"The Philipstown WireCar Grand Prix\""
+  },
+  "u:http://fr.africanews.com/2026/12/15/ghana-le-detroit-dormuz-au-menu-de-la-visite-du-chef-de-la-diplomatie-iranienne": {
+    "date": "2026-12-17",
+    "title": "Ghana : le chef de la diplomatie iranienne évoque la situation du détroit d'Ormuz"
+  },
   "u:http://fr.africanews.com/2026/12/15/lintelligence-artificielle-est-t-elle-une-menace-pour-les-emplois-en-afrique": {
     "date": "2026-12-16",
     "title": "L'intelligence artificielle est-elle une menace pour les emplois en Afrique ?"
+  },
+  "u:http://fr.africanews.com/2026/12/15/moyen-orient-des-navires-bloques-dans-le-detroit-dormuz-les-negociations-dans-limpasse": {
+    "date": "2026-12-17",
+    "title": "Moyen-Orient : des navires toujours bloqués dans le détroit d'Ormuz"
+  },
+  "u:http://fr.africanews.com/2026/12/16/nigeria-le-festival-lagos-feat-paris-renforce-les-liens-culturels-franco-nigerians": {
+    "date": "2026-12-17",
+    "title": "Le festival \"Lagos feat. Paris\" renforce les liens culturels franco-nigérians"
+  },
+  "u:http://fr.africanews.com/2026/12/16/rdc-des-saisies-de-446-millions-deuros-contestees-en-belgique": {
+    "date": "2026-12-17",
+    "title": "RDC : 446 millions d’euros saisis en Belgique dans l'entourage de Tshisekedi"
   },
   "u:https://api.worldbank.org/v2/country/ben/indicator/fx.own.totl.zs": {
     "date": "2026-12-02",
@@ -875,6 +895,34 @@
     "date": "2026-12-16",
     "title": "S&#xe9;n&#xe9;gal: Les poup&#xe9;es africaines - Au-del&#xe0; du ludique des objets qui vendent la culture s&#xe9;n&#xe9;galaise &#xe0; la FIDAK"
   },
+  "u:https://fr.allafrica.com/stories/202612160236.html": {
+    "date": "2026-12-17",
+    "title": "Nigeria: L'inflation atteint son plus bas niveau de 2026 &#xe0; l'approche de la pr&#xe9;sidentielle"
+  },
+  "u:https://fr.allafrica.com/stories/202612160259.html": {
+    "date": "2026-12-17",
+    "title": "Afrique: Revue de presse de l'Afrique Francophone du 16 d&#xe9;cembre 2026"
+  },
+  "u:https://fr.allafrica.com/stories/202612160285.html": {
+    "date": "2026-12-17",
+    "title": "Afrique de l'Ouest: BRVM - Forte augmentation de pr&#xe8;s de 165 milliards de FCFA de la capitalisation du march&#xe9; des obligations ce mardi 15 d&#xe9;cembre 2026"
+  },
+  "u:https://fr.allafrica.com/stories/202612160498.html": {
+    "date": "2026-12-17",
+    "title": "Afrique de l'Ouest: La C&#xf4;te d'Ivoire l&#xe8;ve 110 milliards de FCFA sur le march&#xe9; financier de l'UEMOA"
+  },
+  "u:https://fr.allafrica.com/stories/202612160660.html": {
+    "date": "2026-12-17",
+    "title": "S&#xe9;n&#xe9;gal: Le pays et la Mauritanie attach&#xe9;s &#xe0; une approche concert&#xe9;e de la gestion frontali&#xe8;re"
+  },
+  "u:https://fr.allafrica.com/stories/202612160666.html": {
+    "date": "2026-12-17",
+    "title": "Cote d'Ivoire: La 5G enfin d&#xe9;ploy&#xe9;e dans plusieurs villes du pays"
+  },
+  "u:https://fr.allafrica.com/stories/202612160685.html": {
+    "date": "2026-12-17",
+    "title": "Afrique de l'Ouest: Le S&#xe9;n&#xe9;gal adopte le budget 2027 par d&#xe9;cret alors que le pays sollicite un pr&#xea;t de 2,2 milliards de dollars aupr&#xe8;s du FMI"
+  },
   "u:https://fr.apanews.net/business/air-burkina-reprend-libreville": {
     "date": "2026-11-23",
     "title": "Air Burkina reprend sur Libreville"
@@ -1119,6 +1167,10 @@
     "date": "2026-11-27",
     "title": "Banque centrale européenne : l’Espagnol Pablo Hernandez de Cos choisi pour succéder à Christine Lagarde"
   },
+  "u:https://rti.info/industrie-petroliere-un-partenariat-ivoiro-americain-pour-une-raffinerie-de-7-milliards-de-dollars-a-san-pedro": {
+    "date": "2026-12-17",
+    "title": "Industrie pétrolière : un partenariat ivoiro-américain pour une raffinerie de 7 milliards de dollars à San Pedro"
+  },
   "u:https://rti.info/warren-buffett-le-legendaire-investisseur-americain-est-mort-a-96-ans": {
     "date": "2026-12-03",
     "title": "Warren Buffett, le légendaire investisseur américain, est mort à 96 ans"
@@ -1286,6 +1338,14 @@
   "u:https://www.agenceecofin.com/actualites-finance/1611-143452-maroc-volkswagen-vise-49-d-une-coentreprise-de-batteries-avec-le-chinois-gotion": {
     "date": "2026-11-17",
     "title": "Maroc : Volkswagen vise 49 % d’une coentreprise de batteries avec le chinois Gotion"
+  },
+  "u:https://www.agenceecofin.com/actualites-finance/1612-144481-cote-d-ivoire-le-benefice-de-solibra-progresse-de-11-au-troisieme-trimestre-mais-la-marge-recule": {
+    "date": "2026-12-17",
+    "title": "Côte d’Ivoire : le bénéfice de Solibra progresse de 11 % au troisième trimestre, mais la marge recule"
+  },
+  "u:https://www.agenceecofin.com/actualites-finance/1612-144498-zambie-le-fmi-approuve-un-nouvel-accord-de-1-4-milliard-sur-trois-ans": {
+    "date": "2026-12-17",
+    "title": "Zambie : le FMI approuve un nouvel accord de 1,4 milliard $ sur trois ans"
   },
   "u:https://www.agenceecofin.com/actualites-finance/1711-143492-mali-kura-le-forum-international-de-l-investissement-se-tiendra-les-11-et-12-decembre-2026-a-bamako": {
     "date": "2026-11-18",
@@ -1623,6 +1683,10 @@
     "date": "2026-11-17",
     "title": "Agroalimentaire : après le sucre, Dangote envisage d’investir dans le cacao au Ghana"
   },
+  "u:https://www.agenceecofin.com/actualites/1612-144503-maroc-la-kfw-accorde-536-millions-pour-accompagner-les-reformes-economiques": {
+    "date": "2026-12-17",
+    "title": "Maroc : la KfW accorde 536 millions $ pour accompagner les réformes économiques"
+  },
   "u:https://www.agenceecofin.com/actualites/1711-143489-le-rwanda-et-le-cambodge-veulent-faciliter-les-transactions-financieres-entre-leurs-marches": {
     "date": "2026-11-18",
     "title": "Le Rwanda et le Cambodge veulent faciliter les transactions financières entre leurs marchés"
@@ -1882,6 +1946,10 @@
   "u:https://www.sikafinance.com/marches/brvm-smb-garde-le-vent-en-poupe-et-signe-un-nouveau-bond-de-7-49-_65470": {
     "date": "2026-11-04",
     "title": "BRVM : SMB garde le vent en poupe et signe un nouveau bond de 7,49 %"
+  },
+  "u:https://www.sikafinance.com/marches/burkina-faso-40-experts-locaux-et-de-la-diaspora-mobilises-pour-concevoir-un-modele-dia-independant_66411": {
+    "date": "2026-12-17",
+    "title": "Burkina Faso : 40 experts locaux et de la diaspora mobilisés pour concevoir un modèle d’IA indépendant"
   },
   "u:https://www.sikafinance.com/marches/burkina-pres-de-26-milliards-fcfa-investis-dans-un-complexe-industriel-pour-produire-des-equipements-hydrauliques_66078": {
     "date": "2026-12-03",
