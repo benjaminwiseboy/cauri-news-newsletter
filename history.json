@@ -1,8 +1,4 @@
 {
-  "u:http://fr.africanews.com/2026/10/30/cinema-guineen-une-nouvelle-generation-veut-rallumer-les-projecteurs": {
-    "date": "2026-11-02",
-    "title": "Cinéma guinéen : une nouvelle génération veut rallumer les projecteurs"
-  },
   "u:http://fr.africanews.com/2026/10/31/dakar-2026-le-senegal-ecrit-lhistoire-olympique-africaine": {
     "date": "2026-11-03",
     "title": "JOJ Dakar 2026 : Khaby Lame et Omar Sy portent la flamme olympique au Sénégal"
@@ -267,13 +263,29 @@
     "date": "2026-12-17",
     "title": "Moyen-Orient : des navires toujours bloqués dans le détroit d'Ormuz"
   },
+  "u:http://fr.africanews.com/2026/12/16/au-mozambique-el-nino-menace-les-recoltes-et-met-a-lepreuve-les-agriculteurs": {
+    "date": "2026-12-18",
+    "title": "Mozambique : El Niño menace les récoltes et met à l’épreuve les agriculteurs"
+  },
   "u:http://fr.africanews.com/2026/12/16/nigeria-le-festival-lagos-feat-paris-renforce-les-liens-culturels-franco-nigerians": {
     "date": "2026-12-17",
     "title": "Le festival \"Lagos feat. Paris\" renforce les liens culturels franco-nigérians"
   },
+  "u:http://fr.africanews.com/2026/12/16/proces-bollore-les-parties-civiles-denoncent-la-corruption-au-sommet-de-letat-togolais": {
+    "date": "2026-12-18",
+    "title": "Bolloré : les parties civiles dénoncent la corruption au sommet de l’État togolais"
+  },
   "u:http://fr.africanews.com/2026/12/16/rdc-des-saisies-de-446-millions-deuros-contestees-en-belgique": {
     "date": "2026-12-17",
     "title": "RDC : 446 millions d’euros saisis en Belgique dans l'entourage de Tshisekedi"
+  },
+  "u:http://fr.africanews.com/2026/12/17/coupe-intercontinentale-le-psg-sacre-face-aux-mamelodi-sundowns": {
+    "date": "2026-12-18",
+    "title": "Les Mamelodi Sundowns s'inclinent face au PSG en Coupe intercontinentale"
+  },
+  "u:http://fr.africanews.com/2026/12/17/tayc-a-la-conquete-du-public-international-avec-son-style-afrolove": {
+    "date": "2026-12-18",
+    "title": "Tayc à la conquête du public international avec son style Afrolove"
   },
   "u:https://api.worldbank.org/v2/country/ben/indicator/fx.own.totl.zs": {
     "date": "2026-12-02",
@@ -375,6 +387,10 @@
     "date": "2026-12-04",
     "title": "Cameroun : le maïs importé va perdre un avantage douanier vieux de 20 ans"
   },
+  "u:https://ecomatin.net/cameroun-les-reformes-fiscales-de-2027-risquent-de-fragiliser-la-competitivite-des-entreprises-selon-le-cefres": {
+    "date": "2026-12-18",
+    "title": "Cameroun : les réformes fiscales de 2027 risquent de fragiliser la compétitivité des entreprises, selon le CEFRES"
+  },
   "u:https://ecomatin.net/congo-la-hausse-du-dollar-et-dautres-devises-alourdit-la-dette-publique-de-pres-de-52-milliards-fcfa-en-un-mois": {
     "date": "2026-12-04",
     "title": "Congo : la hausse du dollar et d’autres devises alourdit la dette publique de près de 52 milliards FCFA en un mois"
@@ -406,38 +422,6 @@
   "u:https://ecomatin.net/petrole-ndjamena-negocie-avec-pekin-lextension-de-la-raffinerie-de-djarmaya-a-23-000-barils-jour": {
     "date": "2026-11-18",
     "title": "Pétrole : N’Djamena négocie avec Pékin l’extension de la raffinerie de Djarmaya à 23 000 barils/jour"
-  },
-  "u:https://fr.allafrica.com/stories/202610310117.html": {
-    "date": "2026-11-02",
-    "title": "Cameroun: Le g&#xe9;ant nig&#xe9;rian Dangote s'implante dans le secteur p&#xe9;trolier"
-  },
-  "u:https://fr.allafrica.com/stories/202610310141.html": {
-    "date": "2026-11-02",
-    "title": "S&#xe9;n&#xe9;gal: JOJ - Le pr&#xe9;sident Faye appelle &#xe0; transformer les investissements sportifs en opportunit&#xe9;s pour la jeunesse"
-  },
-  "u:https://fr.allafrica.com/stories/202610310156.html": {
-    "date": "2026-11-02",
-    "title": "S&#xe9;n&#xe9;gal: Babacar Mbengue, Dg SAPCO - &#xab; Les Joj doivent marquer le point de d&#xe9;part d'une nouvelle ambition pour Saly et la Petite-C&#xf4;te &#xbb;"
-  },
-  "u:https://fr.allafrica.com/stories/202610310158.html": {
-    "date": "2026-11-02",
-    "title": "Afrique: JOJ Dakar 2026 - Le S&#xe9;n&#xe9;gal donne le coup d'envoi d'une c&#xe9;l&#xe9;bration mondiale de la jeunesse"
-  },
-  "u:https://fr.allafrica.com/stories/202611010019.html": {
-    "date": "2026-11-02",
-    "title": "Togo: Pari r&#xe9;ussi, les bases d'un dialogue durable pos&#xe9;es"
-  },
-  "u:https://fr.allafrica.com/stories/202611010034.html": {
-    "date": "2026-11-02",
-    "title": "S&#xe9;n&#xe9;gal: Kidira, carrefour des bonnes dynamiques s&#xe9;n&#xe9;galo-maliennes"
-  },
-  "u:https://fr.allafrica.com/stories/202611010035.html": {
-    "date": "2026-11-02",
-    "title": "S&#xe9;n&#xe9;gal: Sport et d&#xe9;veloppement durable - Des officiels plaident pour l'investissement dans la jeunesse"
-  },
-  "u:https://fr.allafrica.com/stories/202611010038.html": {
-    "date": "2026-11-02",
-    "title": "S&#xe9;n&#xe9;gal: La r&#xe9;habilitation d'ouvrages hydrauliques annonc&#xe9;e &#xe0; Richard-Toll"
   },
   "u:https://fr.allafrica.com/stories/202611020393.html": {
     "date": "2026-11-03",
@@ -923,6 +907,26 @@
     "date": "2026-12-17",
     "title": "Afrique de l'Ouest: Le S&#xe9;n&#xe9;gal adopte le budget 2027 par d&#xe9;cret alors que le pays sollicite un pr&#xea;t de 2,2 milliards de dollars aupr&#xe8;s du FMI"
   },
+  "u:https://fr.allafrica.com/stories/202612170257.html": {
+    "date": "2026-12-18",
+    "title": "Afrique de l'Ouest: BRVM - Les principaux indices cl&#xf4;turent en baisse"
+  },
+  "u:https://fr.allafrica.com/stories/202612170268.html": {
+    "date": "2026-12-18",
+    "title": "Guin&#xe9;e: Comment une p&#xe9;nurie de devises &#xe9;trang&#xe8;res perturbe les commer&#xe7;ants"
+  },
+  "u:https://fr.allafrica.com/stories/202612170354.html": {
+    "date": "2026-12-18",
+    "title": "Afrique: La ratification du trait&#xe9; sur la haute mer permet au S&#xe9;n&#xe9;gal de d&#xe9;fendre les int&#xe9;r&#xea;ts des pays c&#xf4;tiers, selon un responsable de Greenpeace"
+  },
+  "u:https://fr.allafrica.com/stories/202612170563.html": {
+    "date": "2026-12-18",
+    "title": "Cote d'Ivoire: Baisse de 34 % du r&#xe9;sultat net de la Soci&#xe9;t&#xe9; des Caoutchoucs de Grand B&#xe9;r&#xe9;by au troisi&#xe8;me trimestre 2026"
+  },
+  "u:https://fr.allafrica.com/stories/202612170705.html": {
+    "date": "2026-12-18",
+    "title": "S&#xe9;n&#xe9;gal: Un incendie ravage 41 stands &#xe0; la 34e &#xe9;dition de la FIDAK"
+  },
   "u:https://fr.apanews.net/business/air-burkina-reprend-libreville": {
     "date": "2026-11-23",
     "title": "Air Burkina reprend sur Libreville"
@@ -975,10 +979,6 @@
     "date": "2026-12-10",
     "title": "Cédéao : trois dossiers majeurs examinés avant le Conseil des ministres"
   },
-  "u:https://fr.apanews.net/diplomacy/egypte-accord-de-financement-dun-milliard-de-dollars-avec-la-banque-mondiale": {
-    "date": "2026-11-02",
-    "title": "Egypte : accord de financement d’un milliard de dollars avec la Banque mondiale"
-  },
   "u:https://fr.apanews.net/diplomacy/mali-chine-2052-milliards-de-dollars-dechanges-en-neuf-mois": {
     "date": "2026-11-30",
     "title": "Mali–Chine : 2,052 milliards de dollars d’échanges en neuf mois"
@@ -1018,10 +1018,6 @@
   "u:https://fr.apanews.net/news/gambie-le-prix-de-larachide-fixe-a-542-dollars-la-tonne": {
     "date": "2026-12-11",
     "title": "Gambie : le prix de l’arachide fixé à 542 dollars la tonne"
-  },
-  "u:https://fr.apanews.net/news/joj-dakar-2026-diomaye-faye-place-leconomie-du-sport-au-coeur-des-echanges-diplomatiques": {
-    "date": "2026-11-02",
-    "title": "JOJ Dakar 2026 : Diomaye Faye place l’économie du sport au cœur des échanges diplomatiques"
   },
   "u:https://fr.apanews.net/security/cybersecurite-rabat-accueille-une-initiative-dediee-aux-femmes-africaines": {
     "date": "2026-11-16",
@@ -1162,6 +1158,10 @@
   "u:https://nairametrics.com/2026/12/15/kaduna-saves-n6-1-billion-from-cng-mass-transit-as-fg-commissions-new-lcng-stations": {
     "date": "2026-12-16",
     "title": "Kaduna saves N6.1 billion from CNG mass transit as FG commissions new LCNG stations"
+  },
+  "u:https://nairametrics.com/2026/12/17/lagos-edo-lead-nigerias-state-electricity-market-as-29-billion-opportunity-emerges-report": {
+    "date": "2026-12-18",
+    "title": "Lagos, Edo lead Nigeria’s state electricity market as $29 billion opportunity emerges – Report"
   },
   "u:https://rti.info/banque-centrale-europeenne-lespagnol-pablo-hernandez-de-cos-choisi-pour-succeder-a-christine-lagarde": {
     "date": "2026-11-27",
@@ -1355,6 +1355,10 @@
     "date": "2026-11-18",
     "title": "AFG Holding prévoit de mobiliser 25 millions $ auprès de BluePeak pour ses banques"
   },
+  "u:https://www.agenceecofin.com/actualites-finance/1712-144543-umoa-la-commission-bancaire-renforce-la-preference-regionale-a-la-tete-des-banques": {
+    "date": "2026-12-18",
+    "title": "UMOA : la Commission bancaire renforce la préférence régionale à la tête des banques"
+  },
   "u:https://www.agenceecofin.com/actualites-finance/1811-143549-bvmac-8-obligations-sur-32-ont-ete-echangees-au-premier-semestre-2026": {
     "date": "2026-11-19",
     "title": "BVMAC : 8 obligations sur 32 ont été échangées au premier semestre 2026"
@@ -1491,10 +1495,6 @@
     "date": "2026-11-27",
     "title": "Maroc : les aéroports face au risque d’une croissance plus rapide que leurs capacités"
   },
-  "u:https://www.agenceecofin.com/actualites-numerique/0111-142973-4-ans-apres-le-pari-ethiopien-de-safaricom-entre-avancees-et-contraintes": {
-    "date": "2026-11-02",
-    "title": "4 ans après, le pari éthiopien de Safaricom entre avancées et contraintes"
-  },
   "u:https://www.agenceecofin.com/actualites-numerique/0311-143050-en-somalie-une-nouvelle-academie-annoncee-pour-developper-les-competences-en-ia": {
     "date": "2026-11-04",
     "title": "En Somalie, une nouvelle académie annoncée pour développer les compétences en IA"
@@ -1534,14 +1534,6 @@
   "u:https://www.agenceecofin.com/actualites-numerique/2611-143827-djibouti-104-etablissements-publics-supplementaires-attendus-sur-la-fibre-optique-d-ici-decembre": {
     "date": "2026-11-27",
     "title": "Djibouti : 104 établissements publics supplémentaires attendus sur la fibre optique d’ici décembre"
-  },
-  "u:https://www.agenceecofin.com/actualites-numerique/3010-142959-l-arpce-presente-son-livre-blanc-et-restitue-le-projet-d-adressage-postal-numerique": {
-    "date": "2026-11-02",
-    "title": "L’ARPCE présente son Livre Blanc et les avancées du projet d’Adressage Postal Numérique"
-  },
-  "u:https://www.agenceecofin.com/actualites-services/0111-142969-ethiopian-airlines-relie-le-nord-du-mozambique-a-son-reseau-africain-via-nacala": {
-    "date": "2026-11-02",
-    "title": "Ethiopian Airlines relie le nord du Mozambique à son réseau africain via Nacala"
   },
   "u:https://www.agenceecofin.com/actualites-services/0211-142996-joj-dakar-2026-l-afsf-agra-et-la-fondation-gates-mobilisent-le-sport-pour-la-sante-maternelle-et-infantile": {
     "date": "2026-11-03",
@@ -1702,6 +1694,14 @@
   "u:https://www.agenceecofin.com/actualites/1711-143510-tchad-173-millions-pour-accelerer-la-transformation-du-systeme-educatif-sur-5-ans": {
     "date": "2026-11-18",
     "title": "Tchad : 173 millions $ pour accélérer la transformation du système éducatif sur 5 ans"
+  },
+  "u:https://www.agenceecofin.com/actualites/1712-144524-rwanda-la-croissance-ralentit-a-8-6-au-troisieme-trimestre-2026": {
+    "date": "2026-12-18",
+    "title": "Rwanda : la croissance ralentit à 8,6 % au troisième trimestre 2026"
+  },
+  "u:https://www.agenceecofin.com/actualites/1712-144538-57-millions-de-la-boad-pour-le-futur-centre-de-maintenance-d-air-cote-d-ivoire": {
+    "date": "2026-12-18",
+    "title": "57 millions $ de la BOAD pour le futur centre de maintenance d’Air Côte d’Ivoire"
   },
   "u:https://www.agenceecofin.com/actualites/1811-143529-angola-la-banque-centrale-ramene-son-taux-directeur-a-14-sur-fond-de-desinflation": {
     "date": "2026-11-19",
@@ -1903,10 +1903,6 @@
     "date": "2026-11-12",
     "title": "BIIC Bénin : Le résultat net progresse de 64 % à fin septembre 2026"
   },
-  "u:https://www.sikafinance.com/marches/blanchiment-de-capitaux-la-cote-divoire-officiellement-retiree-de-la-liste-grise-du-gafi_65390": {
-    "date": "2026-11-02",
-    "title": "Blanchiment de capitaux : La Côte d’Ivoire officiellement retirée de la liste grise du GAFI"
-  },
   "u:https://www.sikafinance.com/marches/boa-cote-divoire-apres-les-provisions-les-revenus-prennent-le-relais-au-troisieme-trimestre-2026_65471": {
     "date": "2026-11-04",
     "title": "BOA Côte d’Ivoire : Après les provisions, les revenus prennent le relais au troisième trimestre 2026"
@@ -1967,6 +1963,14 @@
     "date": "2026-11-09",
     "title": "Congo : Plus de 1 132 milliards FCFA d'emprunts et de titres publics programmés en 2027"
   },
+  "u:https://www.sikafinance.com/marches/cote-d-ivoire-une-centrale-a-biomasse-de-coton-de-25-mw-projetee-a-boundiali_66424": {
+    "date": "2026-12-18",
+    "title": "Côte d'Ivoire : Une centrale à biomasse de coton de 25 MW projetée à Boundiali"
+  },
+  "u:https://www.sikafinance.com/marches/cote-divoire-7-nouveaux-permis-de-recherche-miniere-accordes-a-3-societes_66426": {
+    "date": "2026-12-18",
+    "title": "Côte d’Ivoire : 7 nouveaux permis de recherche minière accordés à 3 sociétés"
+  },
   "u:https://www.sikafinance.com/marches/cote-divoire-a-compter-du-1er-janvier-2027-la-carte-biometrique-de-la-cmu-sera-lunique-carte-dassurance-maladie_66266": {
     "date": "2026-12-11",
     "title": "Côte d’Ivoire : À compter du 1er janvier 2027, la carte biométrique de la CMU sera l’unique carte d’assurance maladie"
@@ -2019,10 +2023,6 @@
     "date": "2026-12-16",
     "title": "Ghana : Des QR codes pour traquer les produits de la contrefaçon"
   },
-  "u:https://www.sikafinance.com/marches/hausse-de-13-a-354-milliards-fcfa-du-resultat-net-de-sonatel-a-fin-septembre-2026_65361": {
-    "date": "2026-11-02",
-    "title": "Hausse de 13% à 354 milliards FCFA du résultat net de Sonatel à fin septembre 2026"
-  },
   "u:https://www.sikafinance.com/marches/journees-de-l-experience-client-en-afrique-francophone-nsia-banque-cote-d-ivoire-partage-sa-vision_65426": {
     "date": "2026-11-03",
     "title": "Journées de l'expérience client en Afrique francophone : NSIA Banque Côte d'Ivoire partage sa vision"
@@ -2031,6 +2031,10 @@
     "date": "2026-11-13",
     "title": "La BAD et l’AFD renforcent leur alliance pour accélérer le financement des projets en Afrique"
   },
+  "u:https://www.sikafinance.com/marches/la-boad-annonce-un-decaissement-de-25-milliards-fcfa-pour-le-metro-dabidjan_66432": {
+    "date": "2026-12-18",
+    "title": "La BOAD annonce un décaissement de 25 milliards FCFA pour le Métro d’Abidjan"
+  },
   "u:https://www.sikafinance.com/marches/le-nigeria-affirme-avoir-bloque-72-millions-de-tentatives-de-cyberattaques-apres-une-fuite-de-donnees_66354": {
     "date": "2026-12-15",
     "title": "Le Nigeria affirme avoir bloqué 72 millions de tentatives de cyberattaques après une fuite de données"
@@ -2038,10 +2042,6 @@
   "u:https://www.sikafinance.com/marches/les-7-pays-africains-ou-les-grandes-entreprises-soutiennent-le-plus-les-startups-technologiques_65983": {
     "date": "2026-11-27",
     "title": "Les 7 pays africains où les grandes entreprises soutiennent le plus les startups technologiques"
-  },
-  "u:https://www.sikafinance.com/marches/lithium-apres-le-mali-kodal-minerals-veut-renforcer-sa-presence-en-afrique-de-louest-en-misant-sur-le-ghana_65386": {
-    "date": "2026-11-02",
-    "title": "Lithium : Après le Mali, Kodal Minerals veut renforcer sa présence en Afrique de l’Ouest en misant sur le Ghana"
   },
   "u:https://www.sikafinance.com/marches/mediterrania-capital-partners-investit-dans-afg-assurances-pole-assurance-datlantic-group-pour-accompagner-son-expansion-en-afrique-francophone_65429": {
     "date": "2026-11-03",
@@ -2058,10 +2058,6 @@
   "u:https://www.sikafinance.com/marches/niger-le-fmi-debloque-33-millions-usd-et-prepare-un-nouveau-programme-de-203-millions-usd_66106": {
     "date": "2026-12-04",
     "title": "Niger : Le FMI débloque 33 millions USD et prépare un nouveau programme de 203 millions USD"
-  },
-  "u:https://www.sikafinance.com/marches/nigeria-google-play-et-google-wallet-font-leur-entree-officielle-sur-le-marche-du-paiement-mobile_65384": {
-    "date": "2026-11-02",
-    "title": "Nigeria : Google Play et Google Wallet font leur entrée officielle sur le marché du paiement mobile"
   },
   "u:https://www.sikafinance.com/marches/nigeria-la-raffinerie-dangote-fera-son-entree-a-la-bourse-de-lagos-le-1er-decembre_65975": {
     "date": "2026-11-27",
@@ -2103,10 +2099,6 @@
     "date": "2026-12-15",
     "title": "Sénégal : Les grandes lignes de la nouvelle réforme fiscale"
   },
-  "u:https://www.sikafinance.com/marches/senegal-moodys-abaisse-la-dette-exterieure-a-ca-et-anticipe-jusqua-65-de-pertes-pour-les-creanciers_65362": {
-    "date": "2026-11-02",
-    "title": "Sénégal : Moody’s abaisse la dette extérieure à ‘’Ca’’ et anticipe jusqu’à 65% de pertes pour les créanciers"
-  },
   "u:https://www.sikafinance.com/marches/sirexe-2026-ce-que-le-centre-danalyses-et-de-recherche-de-petroci-sapprete-a-reveler-au-public_65750": {
     "date": "2026-11-17",
     "title": "SIREXE 2026 : Ce que le Centre d’analyses et de recherche de PETROCI s’apprête à révéler au public"
@@ -2130,10 +2122,6 @@
   "u:https://www.sikafinance.com/marches/togo-la-boad-injecte-45-milliards-fcfa-supplementaires-dans-la-mecanisation-et-lirrigation-agricoles_66109": {
     "date": "2026-12-04",
     "title": "Togo : La BOAD injecte 45 milliards FCFA supplémentaires dans la mécanisation et l’irrigation agricoles"
-  },
-  "u:https://www.sikafinance.com/marches/uemoa-la-boad-et-proparco-mobilisent-de-nouvelles-ressources-pour-financer-le-secteur-prive_65387": {
-    "date": "2026-11-02",
-    "title": "UEMOA : La BOAD et Proparco mobilisent de nouvelles ressources pour financer le secteur privé"
   },
   "u:https://www.sikafinance.com/marches/uemoa-le-risque-souverain-pese-sur-37-6-des-actifs-bancaires_65810": {
     "date": "2026-11-19",
