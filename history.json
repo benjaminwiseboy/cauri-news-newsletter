@@ -1,8 +1,4 @@
 {
-  "u:http://fr.africanews.com/2026/11/05/a-gaza-un-deplace-palestinien-fabrique-une-eolienne-pour-avoir-de-lelectricite": {
-    "date": "2026-11-06",
-    "title": "A Gaza, l'ingéniosité d'un déplacé redonne de l'électricité aux familles"
-  },
   "u:http://fr.africanews.com/2026/11/06/les-attaques-contre-les-systemes-deau-ont-triple-selon-un-rapport-de-lunicef": {
     "date": "2026-11-09",
     "title": "Les attaques contre les systèmes d'eau ont triplé selon un rapport de l'UNICEF"
@@ -359,9 +355,21 @@
     "date": "2026-12-18",
     "title": "Cameroun : les réformes fiscales de 2027 risquent de fragiliser la compétitivité des entreprises, selon le CEFRES"
   },
+  "u:https://ecomatin.net/cameroun-une-taxe-de-2-sur-les-reexportations-pour-mieux-encadrer-la-depense-fiscale": {
+    "date": "2026-12-22",
+    "title": "Cameroun : une taxe de 2 % sur les réexportations pour mieux encadrer la dépense fiscale"
+  },
   "u:https://ecomatin.net/congo-la-hausse-du-dollar-et-dautres-devises-alourdit-la-dette-publique-de-pres-de-52-milliards-fcfa-en-un-mois": {
     "date": "2026-12-04",
     "title": "Congo : la hausse du dollar et d’autres devises alourdit la dette publique de près de 52 milliards FCFA en un mois"
+  },
+  "u:https://ecomatin.net/douala-limmeuble-de-lhotel-le-diplomate-mis-aux-encheres-a-partir-de-950-millions-fcfa": {
+    "date": "2026-12-22",
+    "title": "Douala : l’immeuble de l’hôtel Le Diplomate mis aux enchères à partir de 950 millions FCFA"
+  },
+  "u:https://ecomatin.net/filiere-bois-la-filiale-camerounaise-du-hongkongais-vicwood-entre-en-liquidation-apres-trente-ans-dexploitation": {
+    "date": "2026-12-22",
+    "title": "Filière bois : la filiale camerounaise du hongkongais Vicwood entre en liquidation après trente ans d’exploitation"
   },
   "u:https://ecomatin.net/gabon-la-bei-approuve-un-pret-de-27-milliards-fcfa-pour-la-gestion-des-ordures-menageres": {
     "date": "2026-11-20",
@@ -391,9 +399,9 @@
     "date": "2026-11-18",
     "title": "Pétrole : N’Djamena négocie avec Pékin l’extension de la raffinerie de Djarmaya à 23 000 barils/jour"
   },
-  "u:https://fr.allafrica.com/stories/202611050444.html": {
-    "date": "2026-11-06",
-    "title": "Cote d'Ivoire: Hausse de 43% du r&#xe9;sultat net de la Soci&#xe9;t&#xe9; Multinationale de Bitumes au premier semestre 2026."
+  "u:https://ecomatin.net/phosphate-au-congo-kropz-cherche-un-repreneur-sous-la-menace-dun-retrait-de-permis": {
+    "date": "2026-12-22",
+    "title": "Phosphate au Congo : Kropz cherche un repreneur sous la menace d’un retrait de permis"
   },
   "u:https://fr.allafrica.com/stories/202611070248.html": {
     "date": "2026-11-09",
@@ -863,6 +871,18 @@
     "date": "2026-12-21",
     "title": "S&#xe9;n&#xe9;gal: La diaspora r&#xe9;clame des garanties pour investir au pays"
   },
+  "u:https://fr.allafrica.com/stories/202612210309.html": {
+    "date": "2026-12-22",
+    "title": "Guin&#xe9;e: Le pays a organis&#xe9; ses premi&#xe8;res &#xe9;lections s&#xe9;natoriales"
+  },
+  "u:https://fr.allafrica.com/stories/202612210597.html": {
+    "date": "2026-12-22",
+    "title": "S&#xe9;n&#xe9;gal: Coop&#xe9;ration avec le FMI - Le pays en bonne voie pour d&#xe9;crocher 1 243 milliards de FCFA"
+  },
+  "u:https://fr.allafrica.com/stories/202612210738.html": {
+    "date": "2026-12-22",
+    "title": "Cote d'Ivoire: La soci&#xe9;t&#xe9; Sicable annonce une baisse de 1,187 milliard FCFA de son r&#xe9;sultat net au 3&#xe8;me trimestre 2026"
+  },
   "u:https://fr.apanews.net/business/air-burkina-reprend-libreville": {
     "date": "2026-11-23",
     "title": "Air Burkina reprend sur Libreville"
@@ -1003,14 +1023,6 @@
     "date": "2026-12-14",
     "title": "Tunisie-UE : Tunis veut un partenariat mieux adapté aux mutations internationales"
   },
-  "u:https://nairametrics.com/2026/11/05/nigeria-records-3-33-million-barrels-of-crude-oil-theft-in-2025-nuprc": {
-    "date": "2026-11-06",
-    "title": "Nigeria records 3.33 million barrels of crude oil theft in 2025 – NUPRC"
-  },
-  "u:https://nairametrics.com/2026/11/05/shell-nigeria-gas-expands-network-to-deliver-reliable-gas-to-manufacturers": {
-    "date": "2026-11-06",
-    "title": "Shell Nigeria Gas expands network to deliver reliable gas to manufacturers"
-  },
   "u:https://nairametrics.com/2026/11/06/nigerian-ev-manufacturers-importers-lament-limited-access-to-bank-forex": {
     "date": "2026-11-09",
     "title": "Nigerian EV manufacturers, importers lament limited access to bank forex"
@@ -1078,6 +1090,10 @@
   "u:https://rti.info/banque-centrale-europeenne-lespagnol-pablo-hernandez-de-cos-choisi-pour-succeder-a-christine-lagarde": {
     "date": "2026-11-27",
     "title": "Banque centrale européenne : l’Espagnol Pablo Hernandez de Cos choisi pour succéder à Christine Lagarde"
+  },
+  "u:https://rti.info/inclusion-financiere-une-agence-de-microfinance-ouvre-a-attinguie": {
+    "date": "2026-12-22",
+    "title": "Inclusion financière : une agence de microfinance ouvre à Attinguié"
   },
   "u:https://rti.info/industrie-petroliere-un-partenariat-ivoiro-americain-pour-une-raffinerie-de-7-milliards-de-dollars-a-san-pedro": {
     "date": "2026-12-17",
@@ -1154,14 +1170,6 @@
   "u:https://www.agenceecofin.com/actualites-finance/0412-144115-coris-bank-ci-246-2-millions-de-demandes-enregistrees-pour-son-opv": {
     "date": "2026-12-07",
     "title": "Coris Bank CI : 246,2 millions $ de demandes enregistrées pour son OPV"
-  },
-  "u:https://www.agenceecofin.com/actualites-finance/0511-143140-africa-diamond-invest-obtient-son-agrement-et-devient-la-deuxieme-sgi-agreee-au-togo": {
-    "date": "2026-11-06",
-    "title": "Africa Diamond Invest obtient son agrément et devient la deuxième SGI agréée au Togo"
-  },
-  "u:https://www.agenceecofin.com/actualites-finance/0511-143147-uemoa-les-paiements-mobiles-se-multiplient-mais-leur-adoption-reste-inegale-chez-les-commercants": {
-    "date": "2026-11-06",
-    "title": "UEMOA : les paiements mobiles se multiplient, mais leur adoption reste inégale chez les commerçants"
   },
   "u:https://www.agenceecofin.com/actualites-finance/0612-144130-burkina-faso-l-ex-fidelis-finance-leve-15-milliards-fcfa-lors-de-son-4e-emprunt-obligataire": {
     "date": "2026-12-07",
@@ -1271,10 +1279,6 @@
     "date": "2026-12-02",
     "title": "Prix du cuivre : retour sur un mois de novembre décevant sur les marchés mondiaux"
   },
-  "u:https://www.agenceecofin.com/actualites-industries/0511-143159-projet-aurifere-de-doropo-nsia-banque-participe-a-une-mobilisation-de-148-milliards-fcfa-pour-une-mine-en-cote-d-ivoire": {
-    "date": "2026-11-06",
-    "title": "Projet aurifère de Doropo : NSIA Banque participe à une mobilisation de 148 milliards FCFA pour une mine en Côte d’Ivoire"
-  },
   "u:https://www.agenceecofin.com/actualites-industries/0912-144245-namibie-reconafrica-lance-des-essais-de-production-sur-sa-decouverte-gaziere": {
     "date": "2026-12-10",
     "title": "Namibie : ReconAfrica lance des essais de production sur sa découverte gazière"
@@ -1363,18 +1367,6 @@
     "date": "2026-11-27",
     "title": "Maroc : les aéroports face au risque d’une croissance plus rapide que leurs capacités"
   },
-  "u:https://www.agenceecofin.com/actualites-numerique/0511-143136-infrastructures-telecoms-la-zambie-explore-des-partenariats-avec-les-entreprises-allemandes": {
-    "date": "2026-11-06",
-    "title": "Infrastructures télécoms : la Zambie explore des partenariats avec les entreprises allemandes"
-  },
-  "u:https://www.agenceecofin.com/actualites-numerique/0511-143144-paiements-instantanes-ce-que-pi-spi-peut-changer-pour-les-entreprises-de-l-uemoa": {
-    "date": "2026-11-06",
-    "title": "Paiements instantanés : ce que PI-SPI peut changer pour les entreprises de l’UEMOA"
-  },
-  "u:https://www.agenceecofin.com/actualites-numerique/0511-143145-le-benin-mise-sur-les-ateliers-de-fabrication-numerique-pour-stimuler-l-innovation-locale": {
-    "date": "2026-11-06",
-    "title": "Le Bénin mise sur les ateliers de fabrication numérique pour stimuler l’innovation locale"
-  },
   "u:https://www.agenceecofin.com/actualites-numerique/1111-143324-kenya-la-mutualisation-des-moyens-pour-elargir-lacces-a-la-cybersecurite": {
     "date": "2026-11-12",
     "title": "Kenya : la mutualisation des moyens pour élargir l'accès à la cybersécurité"
@@ -1399,10 +1391,6 @@
     "date": "2026-11-27",
     "title": "Djibouti : 104 établissements publics supplémentaires attendus sur la fibre optique d’ici décembre"
   },
-  "u:https://www.agenceecofin.com/actualites-services/0511-143142-emploi-des-jeunes-la-tanzanie-lance-un-plan-quinquennal-de-stages-pour-les-diplomes-du-superieur": {
-    "date": "2026-11-06",
-    "title": "Emploi des jeunes : la Tanzanie lance un plan quinquennal de stages pour les diplômés du supérieur"
-  },
   "u:https://www.agenceecofin.com/actualites/0212-143996-kenya-l-inflation-accelere-a-7-6-en-novembre-portee-par-l-alimentation-et-les-transports": {
     "date": "2026-12-03",
     "title": "Kenya : l’inflation accélère à 7,6 % en novembre, portée par l’alimentation et les transports"
@@ -1414,18 +1402,6 @@
   "u:https://www.agenceecofin.com/actualites/0312-144032-kenya-le-gouvernement-prevoit-100-000-stages-publics-pour-faciliter-l-insertion-des-jeunes-diplomes": {
     "date": "2026-12-04",
     "title": "Kenya : le gouvernement prévoit 100 000 stages publics pour faciliter l’insertion des jeunes diplômés"
-  },
-  "u:https://www.agenceecofin.com/actualites/0511-143148-guinee-bissau-le-deficit-budgetaire-passe-de-8-2-a-4-2-du-pib-en-trois-ans-fmi": {
-    "date": "2026-11-06",
-    "title": "Guinée-Bissau : le déficit budgétaire passe de 8,2 % à 4,2 % du PIB en trois ans (FMI)"
-  },
-  "u:https://www.agenceecofin.com/actualites/0511-143157-le-benin-veut-faciliter-l-acces-des-entreprises-industrielles-aux-financements-de-long-terme": {
-    "date": "2026-11-06",
-    "title": "Le Bénin veut faciliter l’accès des entreprises industrielles aux financements de long terme"
-  },
-  "u:https://www.agenceecofin.com/actualites/0511-143158-ouganda-lallemagne-renforce-son-soutien-au-developpement-economique": {
-    "date": "2026-11-06",
-    "title": "Ouganda : l'Allemagne renforce son soutien au développement économique"
   },
   "u:https://www.agenceecofin.com/actualites/0512-144120-quand-une-mine-annonce-100-tonnes-d-or-en-reserve-combien-finissent-en-lingots": {
     "date": "2026-12-07",
@@ -1635,6 +1611,10 @@
     "date": "2026-11-16",
     "title": "Christian Jekinnou (Afric'innov) : « Le financement est disponible, le problème, c'est qu'il n'est pas là où on en a besoin »"
   },
+  "u:https://www.aip.ci/cote-divoire-aip-babituning-show-le-1er-festival-du-tuning-auto-moto-dafrique-de-louest-lance-a-abidjan": {
+    "date": "2026-12-22",
+    "title": "Côte d’Ivoire-AIP/ Babituning Show : le 1er festival du tuning auto-moto d’Afrique de l’Ouest lancé à Abidjan"
+  },
   "u:https://www.aip.ci/cote-divoire-aip-beugre-mambe-lance-les-12e-journees-nationales-des-pme-axees-sur-lemergence-des-champions-nationaux": {
     "date": "2026-12-16",
     "title": "Côte d’Ivoire-AIP/ Beugré Mambé lance les 12è Journées nationales des PME axées sur l’émergence des « champions nationaux »"
@@ -1658,6 +1638,10 @@
   "u:https://www.aip.ci/cote-divoire-aip-loic-renforce-les-capacites-des-douaniers-sur-lutilisation-du-bordereau-de-suivi-des-cargaisons-a-san-pedro": {
     "date": "2026-12-03",
     "title": "Côte d’Ivoire-AIP/L’OIC renforce les capacités des douaniers sur l’utilisation du bordereau de suivi des cargaisons à San Pedro"
+  },
+  "u:https://www.aip.ci/cote-divoire-aip-mobilite-electrique-le-ministre-amadou-kone-lance-le-deploiement-de-1-000-taxis-electriques-a-abidjan": {
+    "date": "2026-12-22",
+    "title": "Côte d’Ivoire-AIP / Mobilité électrique : le ministre Amadou Koné lance le déploiement de 1 000 taxis électriques à Abidjan"
   },
   "u:https://www.aip.ci/cote-divoire-aip-numerique-20-femmes-beneficient-de-financements-pour-lancer-leurs-activites-entrepreneuriales": {
     "date": "2026-12-04",
@@ -1703,6 +1687,22 @@
     "date": "2026-12-03",
     "title": "Portée par l’effet Ouattara, la Côte d’Ivoire fait saliver les investisseurs"
   },
+  "u:https://www.financialafrik.com/2026/12/21/kevin-kariuki-quitte-la-bad-pour-diriger-les-operations-africaines-dacwa": {
+    "date": "2026-12-22",
+    "title": "Kevin Kariuki quitte la BAD pour diriger les opérations africaines d’Acwa"
+  },
+  "u:https://www.financialafrik.com/2026/12/21/koudus-zounon-prend-les-commandes-de-sunu-assurances-vie-togo": {
+    "date": "2026-12-22",
+    "title": "Koudus Zounon prend les commandes de SUNU Assurances Vie Togo"
+  },
+  "u:https://www.financialafrik.com/2026/12/21/les-bourses-de-casablanca-dabidjan-et-de-kigali-sassocient-autour-dun-dispositif-de-double-cotation": {
+    "date": "2026-12-22",
+    "title": "Les bourses de Casablanca, d’Abidjan et de Kigali s’associent autour d’un dispositif de double cotation"
+  },
+  "u:https://www.financialafrik.com/2026/12/21/nigeria-agusto-co-releve-la-notation-de-stanbic-ibtc-insurance-a-a": {
+    "date": "2026-12-22",
+    "title": "Nigéria : Agusto & Co. relève la notation de Stanbic IBTC Insurance à A+"
+  },
   "u:https://www.rfi.fr/fr/%c3%a9conomie/20261202-l-afrique-du-sud-%c3%a9chappe-%c3%a0-la-r%c3%a9cession-au-troisi%c3%a8me-trimestre": {
     "date": "2026-12-03",
     "title": "L'Afrique du Sud échappe à la récession au troisième trimestre"
@@ -1743,9 +1743,9 @@
     "date": "2026-12-21",
     "title": "Arnaque foncière en Côte d'Ivoire : Le ministère de l'Urbanisme alerte sur une fausse page Facebook"
   },
-  "u:https://www.sikafinance.com/marches/baisse-de-89-du-benefice-de-sicable-a-fin-septembre-2026_65520": {
-    "date": "2026-11-06",
-    "title": "Baisse de 89% du bénéfice de SICABLE à fin septembre 2026"
+  "u:https://www.sikafinance.com/marches/benin-3-milliards-usd-de-la-bad-laiib-et-la-boad-pour-leau-potable-et-lirrigation_66475": {
+    "date": "2026-12-22",
+    "title": "Bénin : 3 milliards USD de la BAD, l’AIIB et la BOAD pour l’eau potable et l’irrigation"
   },
   "u:https://www.sikafinance.com/marches/benin-fitch-ratings-releve-la-note-souveraine-du-pays-a-bb--une-consecration-des-performances-economiques_66317": {
     "date": "2026-12-14",
@@ -1787,13 +1787,25 @@
     "date": "2026-11-27",
     "title": "BRVM : NSIA Banque CI à contre-courant d'un marché sous pression"
   },
+  "u:https://www.sikafinance.com/marches/brvm-semaine-51-servair-abidjan-signe-un-rebond-alios-finance-ci-et-agl-ci-accusent-le-coup_66474": {
+    "date": "2026-12-22",
+    "title": "BRVM / Semaine 51 : SERVAIR Abidjan signe un rebond, Alios Finance CI et AGL CI accusent le coup"
+  },
   "u:https://www.sikafinance.com/marches/brvm-sicable-s-illustre-dans-une-seance-de-reprise_65655": {
     "date": "2026-11-12",
     "title": "BRVM : SICABLE s'illustre dans une séance de reprise"
   },
+  "u:https://www.sikafinance.com/marches/brvm-une-ouverture-hesitante-agl-ci-reprend-des-couleurs_66489": {
+    "date": "2026-12-22",
+    "title": "BRVM : Une ouverture hésitante, AGL CI reprend des couleurs"
+  },
   "u:https://www.sikafinance.com/marches/burkina-faso-40-experts-locaux-et-de-la-diaspora-mobilises-pour-concevoir-un-modele-dia-independant_66411": {
     "date": "2026-12-17",
     "title": "Burkina Faso : 40 experts locaux et de la diaspora mobilisés pour concevoir un modèle d’IA indépendant"
+  },
+  "u:https://www.sikafinance.com/marches/burkina-plus-de-107-millions-usd-de-la-bad-pour-soutenir-la-production-agricole-et-securiser-lapprovisionnement-en-engrais_66486": {
+    "date": "2026-12-22",
+    "title": "Burkina : Plus de 107 millions USD de la BAD pour soutenir la production agricole et sécuriser l’approvisionnement en engrais"
   },
   "u:https://www.sikafinance.com/marches/burkina-pres-de-26-milliards-fcfa-investis-dans-un-complexe-industriel-pour-produire-des-equipements-hydrauliques_66078": {
     "date": "2026-12-03",
@@ -1814,6 +1826,10 @@
   "u:https://www.sikafinance.com/marches/cote-d-ivoire-une-centrale-a-biomasse-de-coton-de-25-mw-projetee-a-boundiali_66424": {
     "date": "2026-12-18",
     "title": "Côte d'Ivoire : Une centrale à biomasse de coton de 25 MW projetée à Boundiali"
+  },
+  "u:https://www.sikafinance.com/marches/cote-divoire-1-42-milliard-usd-de-la-badea-pour-soutenir-les-investissements-publics-et-prives-sur-la-periode-2027-2030_66481": {
+    "date": "2026-12-22",
+    "title": "Côte d’Ivoire : 1,42 milliard USD de la BADEA pour soutenir les investissements publics et privés sur la période 2027-2030"
   },
   "u:https://www.sikafinance.com/marches/cote-divoire-7-nouveaux-permis-de-recherche-miniere-accordes-a-3-societes_66426": {
     "date": "2026-12-18",
