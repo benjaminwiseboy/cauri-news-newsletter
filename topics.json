@@ -18,7 +18,6 @@
     "capital social (solidité bancaire)": "2026-11-09",
     "capitalisation boursière": "2026-10-29",
     "chaîne de valeur (de la matière première au produit fini)": "2026-10-19",
-    "chaîne de valeur (transformer sur place plutôt que vendre brut)": "2026-08-24",
     "compétitivité (pourquoi certaines entreprises survivent et d'autres pas face à la concurrence)": "2026-10-09",
     "correction boursière (ce que signifie une chute soudaine des indices)": "2026-11-25",
     "coût d'opportunité": "2026-11-11",
@@ -52,6 +51,7 @@
     "investissement progressif (méthode \"petit à petit\" / DCA)": "2026-11-18",
     "l'affacturage": "2026-12-18",
     "l'obligation (prêter à l'État ou à une entreprise)": "2026-12-17",
+    "la notation de crédit": "2026-12-23",
     "la productivité": "2026-12-16",
     "le budget de l'État": "2026-12-14",
     "le flottant (part des actions disponibles à l'achat en bourse)": "2026-10-14",
@@ -97,6 +97,7 @@
     "16e édition de la Biennale Dak'Art": "2026-12-10",
     "193 000 hectares de concession forestière de Vicwood au Cameroun": "2026-12-22",
     "446 millions d'euros saisis en Belgique (RDC)": "2026-12-17",
+    "50 femmes formées à la transformation des céréales à Kaffrine": "2026-12-23",
     "5e édition de la Kivu Fashion Week à Goma": "2026-12-15",
     "89 % des Nigérians envisagent de passer au renouvelable d'ici deux ans": "2026-11-18",
     "Afrique du Sud — l'économie des abeilles et la pollinisation agricole": "2026-10-19",
@@ -171,7 +172,6 @@
     "score 2-0 du PSG face aux Mamelodi Sundowns en Coupe intercontinentale": "2026-12-18",
     "taux de bancarisation au Sénégal (76,46 % en 2024)": "2026-12-02",
     "taux de transformation des dépôts en crédits en Côte d'Ivoire (64 %)": "2026-09-07",
-    "transfert de Carlos Baleba (75 millions d'euros, Brighton → Manchester United)": "2026-08-24",
     "transfert de Sidy Barhama Ndiaye (16 ans) vers Liverpool": "2026-11-27",
     "transferts records de footballeurs africains au mercato 2026": "2026-09-03",
     "vol de pétrole au Nigeria (3,33 millions de barils en 2025)": "2026-11-06",
@@ -181,6 +181,7 @@
     "économie bleue ivoirienne (8 % du PIB, 4 055 milliards FCFA)": "2026-11-30"
   },
   "sack_funfact": {
+    "10e Journée nationale de l'élevage à Sédhiou, devenue foire commerciale": "2026-12-23",
     "Abidjan — le sport comme levier de réseautage professionnel": "2026-10-19",
     "Afreximbank finance un thriller politique inspiré du FESTAC '77": "2026-11-27",
     "Afreximbank investit dans la plateforme Afrobeats de D'Banj": "2026-11-23",
@@ -247,7 +248,6 @@
     "acrobates de rue à Nairobi — l'économie de la débrouille dans les embouteillages": "2026-09-11",
     "ambulance solaire au Kenya (première mondiale)": "2026-08-31",
     "boom des pressings à Dakar — le business sous pression": "2026-10-30",
-    "canards vignerons en Afrique du Sud": "2026-08-24",
     "compétitivité des championnats africains / économie du football de ligue": "2026-10-20",
     "conférence stratégique de la CAF à Sal — le football africain comme industrie": "2026-10-09",
     "cosplay à Nairobi — la jeunesse africaine s'approprie la pop culture mondiale": "2026-08-26",
@@ -276,6 +276,7 @@
   },
   "unsplash": {
     "2ffbvalZbNA": "2026-12-04",
+    "5WQJ_ejZ7y8": "2026-12-23",
     "7d4LREDSPyQ": "2026-12-10",
     "8DEDp6S93Po": "2026-12-11",
     "CH2yRJCocRg": "2026-12-14",
@@ -293,6 +294,7 @@
     "XbYYazLZrzE": "2026-12-04",
     "Zuxxq0iHkN4": "2026-12-18",
     "pDU95uBp5Uw": "2026-12-02",
+    "sbNpn7S9LpA": "2026-12-23",
     "x07ELaNFt34": "2026-12-07"
   }
 }
