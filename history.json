@@ -259,6 +259,10 @@
     "date": "2026-12-21",
     "title": "Sénégal : la Biennale de Dakar clôture un mois de création africaine"
   },
+  "u:http://fr.africanews.com/2026/12/23/senegal-saint-louis-celebre-la-memoire-du-boxeur-battling-siki": {
+    "date": "2026-12-24",
+    "title": "Sénégal : Saint-Louis célèbre la mémoire du boxeur Battling Siki"
+  },
   "u:https://api.worldbank.org/v2/country/ben/indicator/fx.own.totl.zs": {
     "date": "2026-12-02",
     "title": "Adultes ayant un compte (%) — Benin (2024) : 51.8432060403598"
@@ -366,6 +370,10 @@
   "u:https://ecomatin.net/cameroun-les-reformes-fiscales-de-2027-risquent-de-fragiliser-la-competitivite-des-entreprises-selon-le-cefres": {
     "date": "2026-12-18",
     "title": "Cameroun : les réformes fiscales de 2027 risquent de fragiliser la compétitivité des entreprises, selon le CEFRES"
+  },
+  "u:https://ecomatin.net/cameroun-mira-poursuit-son-expansion-avec-un-projet-de-cimenterie-dans-le-centre": {
+    "date": "2026-12-24",
+    "title": "Cameroun : Mira poursuit son expansion avec un projet de cimenterie dans le Centre"
   },
   "u:https://ecomatin.net/cameroun-une-taxe-de-2-sur-les-reexportations-pour-mieux-encadrer-la-depense-fiscale": {
     "date": "2026-12-22",
@@ -911,6 +919,38 @@
     "date": "2026-12-23",
     "title": "S&#xe9;n&#xe9;gal: Kaffrine - Une cinquantaine de femmes form&#xe9;es aux techniques de transformation des c&#xe9;r&#xe9;ales"
   },
+  "u:https://fr.allafrica.com/stories/202612230178.html": {
+    "date": "2026-12-24",
+    "title": "Afrique de l'Ouest: L'Alliance des &#xc9;tats du Sahel tient son troisi&#xe8;me sommet sur fond d'ins&#xe9;curit&#xe9; r&#xe9;gionale"
+  },
+  "u:https://fr.allafrica.com/stories/202612230182.html": {
+    "date": "2026-12-24",
+    "title": "S&#xe9;n&#xe9;gal: SKY Girls mise sur la confiance en soi et l'autonomie des adolescentes"
+  },
+  "u:https://fr.allafrica.com/stories/202612230205.html": {
+    "date": "2026-12-24",
+    "title": "S&#xe9;n&#xe9;gal: Allocation de 30% du FADL aux femmes - Oxfam veut l'inscription de la mesure dans le Code minier"
+  },
+  "u:https://fr.allafrica.com/stories/202612230213.html": {
+    "date": "2026-12-24",
+    "title": "Afrique de l'Ouest: BRVM - Forte hausse de l'indice BRVM Prestige ce mardi 22 d&#xe9;cembre 2026"
+  },
+  "u:https://fr.allafrica.com/stories/202612230221.html": {
+    "date": "2026-12-24",
+    "title": "S&#xe9;n&#xe9;gal: Relance &#xe9;conomique - La Banque mondiale mobilise 400 millions de dollars pour le pays"
+  },
+  "u:https://fr.allafrica.com/stories/202612230235.html": {
+    "date": "2026-12-24",
+    "title": "Togo: Une gouvernance ax&#xe9;e sur les r&#xe9;sultats"
+  },
+  "u:https://fr.allafrica.com/stories/202612230423.html": {
+    "date": "2026-12-24",
+    "title": "Afrique: Le r&#xe9;sultat net de la soci&#xe9;t&#xe9; SOLIBRA progresse de 657 millions FCFA au troisi&#xe8;me trimestre 2026"
+  },
+  "u:https://fr.allafrica.com/stories/202612230597.html": {
+    "date": "2026-12-24",
+    "title": "Afrique de l'Ouest: L'UMOA renforce la surveillance de ses banques"
+  },
   "u:https://fr.apanews.net/business/air-burkina-reprend-libreville": {
     "date": "2026-11-23",
     "title": "Air Burkina reprend sur Libreville"
@@ -994,6 +1034,10 @@
   "u:https://fr.apanews.net/news/gambie-le-prix-de-larachide-fixe-a-542-dollars-la-tonne": {
     "date": "2026-12-11",
     "title": "Gambie : le prix de l’arachide fixé à 542 dollars la tonne"
+  },
+  "u:https://fr.apanews.net/news/le-fmi-et-lethiopie-saccordent-sur-des-financements-de-804-millions-de-dollars": {
+    "date": "2026-12-24",
+    "title": "Le FMI et l’Éthiopie s’accordent sur des financements de 804 millions de dollars"
   },
   "u:https://fr.apanews.net/security/cybersecurite-rabat-accueille-une-initiative-dediee-aux-femmes-africaines": {
     "date": "2026-11-16",
@@ -1407,6 +1451,10 @@
     "date": "2026-12-16",
     "title": "Gabon : vers une plateforme unifiée pour simplifier les démarches administratives"
   },
+  "u:https://www.agenceecofin.com/actualites-numerique/2312-144662-telecom-benin-vers-une-fusion-entre-moov-africa-et-l-operateur-telecoms-national": {
+    "date": "2026-12-24",
+    "title": "Télécom Bénin : vers une fusion entre Moov Africa et l’opérateur télécoms national"
+  },
   "u:https://www.agenceecofin.com/actualites-numerique/2411-143746-ia-le-tchad-veut-renforcer-ses-capacites-nationales-avec-un-laboratoire-soutenu-par-l-uit": {
     "date": "2026-11-25",
     "title": "IA : le Tchad veut renforcer ses capacités nationales avec un laboratoire soutenu par l’UIT"
@@ -1763,6 +1811,22 @@
     "date": "2026-12-23",
     "title": "UMOA : les banques devront répondre aux réclamations des clients sous un mois dès janvier 2027"
   },
+  "u:https://www.financialafrik.com/2026/12/23/afrique-du-sud-sanlam-finalise-le-rachat-des-actions-restantes-de-santam": {
+    "date": "2026-12-24",
+    "title": "Afrique du Sud : Sanlam finalise le rachat des actions restantes de Santam"
+  },
+  "u:https://www.financialafrik.com/2026/12/23/benin-lassurance-maladie-obligatoire-se-dote-de-directives-pour-harmoniser-la-prise-en-charge-des-assures": {
+    "date": "2026-12-24",
+    "title": "Bénin : l’assurance maladie obligatoire se dote de directives pour harmoniser la prise en charge des assurés"
+  },
+  "u:https://www.financialafrik.com/2026/12/23/eco-quelles-banques-centrales-demain": {
+    "date": "2026-12-24",
+    "title": "ECO : Quelles banques centrales demain ?"
+  },
+  "u:https://www.financialafrik.com/2026/12/23/namibie-moodys-ramene-les-perspectives-de-credit-de-positives-a-stables-et-maintient-la-note-b1": {
+    "date": "2026-12-24",
+    "title": "Namibie : Moody’s ramène les perspectives de crédit de positives à stables et maintient la note B1"
+  },
   "u:https://www.rfi.fr/fr/%c3%a9conomie/20261202-l-afrique-du-sud-%c3%a9chappe-%c3%a0-la-r%c3%a9cession-au-troisi%c3%a8me-trimestre": {
     "date": "2026-12-03",
     "title": "L'Afrique du Sud échappe à la récession au troisième trimestre"
@@ -1778,6 +1842,10 @@
   "u:https://www.rfi.fr/fr/afrique/20261201-la-raffinerie-dangote-l%c3%a8ve-2-milliards-de-dollars-lors-de-la-plus-grande-introduction-en-bourse-d-afrique": {
     "date": "2026-12-02",
     "title": "La raffinerie Dangote lève 2 milliards de dollars lors de la plus grande introduction en bourse d'Afrique"
+  },
+  "u:https://www.rfi.fr/fr/afrique/20261223-madagascar-l-%c3%a9tat-affiche-son-intention-d-exploiter-et-de-transformer-l-uranium": {
+    "date": "2026-12-24",
+    "title": "Madagascar: l’État affiche son intention d’exploiter et de transformer l'uranium"
   },
   "u:https://www.sikafinance.com/marches/afrique-1-800-milliards-usd-ont-transite-par-les-systemes-de-paiement-instantane-en-2025_65835": {
     "date": "2026-11-20",
@@ -1983,6 +2051,10 @@
     "date": "2026-12-04",
     "title": "Niger : Le FMI débloque 33 millions USD et prépare un nouveau programme de 203 millions USD"
   },
+  "u:https://www.sikafinance.com/marches/nigeria-70-des-adultes-connectes-esperent-que-lia-augmentera-leurs-revenus_66523": {
+    "date": "2026-12-24",
+    "title": "Nigeria : 70% des adultes connectés espèrent que l’IA augmentera leurs revenus"
+  },
   "u:https://www.sikafinance.com/marches/nigeria-la-raffinerie-dangote-fera-son-entree-a-la-bourse-de-lagos-le-1er-decembre_65975": {
     "date": "2026-11-27",
     "title": "Nigeria : La raffinerie Dangote fera son entrée à la Bourse de Lagos le 1er décembre"
@@ -2018,6 +2090,10 @@
   "u:https://www.sikafinance.com/marches/schneider-electric-presente-l-intelligence-energetique-au-sirexe-2026_65757": {
     "date": "2026-11-17",
     "title": "Schneider Electric présente l'intelligence énergétique au SIREXE 2026"
+  },
+  "u:https://www.sikafinance.com/marches/senegal-fmi-laccord-qui-ouvre-le-coffre-et-devoile-la-facture-cachee_66528": {
+    "date": "2026-12-24",
+    "title": "Sénégal-FMI : L’accord qui ouvre le coffre… et dévoile la facture cachée"
   },
   "u:https://www.sikafinance.com/marches/senegal-les-grandes-lignes-de-la-nouvelle-reforme-fiscale_66339": {
     "date": "2026-12-15",
