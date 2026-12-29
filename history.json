@@ -211,6 +211,14 @@
     "date": "2026-12-29",
     "title": "Le Zimbabwe prêt à lutter contre la sécheresse provoquée par El Niño"
   },
+  "u:http://fr.africanews.com/2026/12/29/an-2027-motsepe-veut-sassurer-que-les-trois-pays-hotes-seront-prets": {
+    "date": "2026-12-30",
+    "title": "CAN 2027 : Motsepe veut s’assurer que les trois pays hôtes seront prêts"
+  },
+  "u:http://fr.africanews.com/2026/12/29/le-carnaval-de-calabar-transforme-les-rues-nigerianes-en-la-plus-grande-fete-dafrique": {
+    "date": "2026-12-30",
+    "title": "Le carnaval de Calabar transforme les rues nigérianes en la plus grande fête d'Afrique"
+  },
   "u:https://api.worldbank.org/v2/country/ben/indicator/fx.own.totl.zs": {
     "date": "2026-12-02",
     "title": "Adultes ayant un compte (%) — Benin (2024) : 51.8432060403598"
@@ -218,6 +226,10 @@
   "u:https://api.worldbank.org/v2/country/ben/indicator/ny.gdp.mktp.kd.zg": {
     "date": "2026-11-25",
     "title": "Croissance du PIB (%) — Benin (2025) : 8.07408453688336"
+  },
+  "u:https://api.worldbank.org/v2/country/bfa/indicator/fx.own.totl.zs": {
+    "date": "2026-12-30",
+    "title": "Adultes ayant un compte (%) — Burkina Faso (2024) : 51.4274911911242"
   },
   "u:https://api.worldbank.org/v2/country/bfa/indicator/ny.gdp.mktp.kd.zg": {
     "date": "2026-11-30",
@@ -283,9 +295,17 @@
     "date": "2026-11-20",
     "title": "Nigeria’s oil ambitions collide with cash crunch among smaller producers"
   },
+  "u:https://ecomatin.net/budget-2027-au-cameroun-lessentiel-des-appuis-budgetaires-suspendu-a-un-accord-avec-le-fmi": {
+    "date": "2026-12-30",
+    "title": "Budget 2027 : au Cameroun, l'essentiel des appuis budgétaires suspendu à un accord avec le FMI"
+  },
   "u:https://ecomatin.net/cacao-touton-verse-116-millions-deuros-de-primes-aux-producteurs-du-cameroun-et-de-trois-autres-pays-africains": {
     "date": "2026-11-26",
     "title": "Cacao : Touton verse 11,6 millions d'euros de primes aux producteurs du Cameroun et de trois autres pays africains"
+  },
+  "u:https://ecomatin.net/cameroun-apres-12-ans-de-sursis-le-gouvernement-ordonne-la-saisie-des-whiskies-en-sachet": {
+    "date": "2026-12-30",
+    "title": "Cameroun : après 12 ans de sursis, le gouvernement ordonne la saisie des whiskies en sachet"
   },
   "u:https://ecomatin.net/cameroun-biere-sodas-eau-minerale-le-detail-des-nouvelles-taxes-prevues-en-2027": {
     "date": "2026-11-30",
@@ -370,6 +390,10 @@
   "u:https://ecomatin.net/mobile-money-le-tchad-veut-supprimer-la-taxe-de-02-sur-les-transferts-dargent": {
     "date": "2026-12-03",
     "title": "Mobile Money : le Tchad veut supprimer la taxe de 0,2 % sur les transferts d’argent"
+  },
+  "u:https://ecomatin.net/notation-souveraine-pourquoi-gic-rating-juge-le-cameroun-moins-risque-que-fitch-moodys-et-sp": {
+    "date": "2026-12-30",
+    "title": "Notation souveraine : Pourquoi GIC Rating juge le Cameroun moins risqué que Fitch, Moody’s et S&amp;P"
   },
   "u:https://ecomatin.net/or-gypse-terres-rares-le-congo-ouvre-1-311-km%c2%b2-a-neuf-nouvelles-entreprises": {
     "date": "2026-12-29",
@@ -855,6 +879,34 @@
     "date": "2026-12-29",
     "title": "Togo: La profession d'huissier se r&#xe9;invente"
   },
+  "u:https://fr.allafrica.com/stories/202612290170.html": {
+    "date": "2026-12-30",
+    "title": "S&#xe9;n&#xe9;gal: Rejet du projet de loi sur la cession des parts de l'&#xc9;tat &#xe0; la BRM"
+  },
+  "u:https://fr.allafrica.com/stories/202612290178.html": {
+    "date": "2026-12-30",
+    "title": "Afrique: Globe Soccer Awards 2026 - Hakimi sacr&#xe9; meilleur d&#xe9;fenseur et Drogba honor&#xe9;"
+  },
+  "u:https://fr.allafrica.com/stories/202612290279.html": {
+    "date": "2026-12-30",
+    "title": "S&#xe9;n&#xe9;gal: L'Assembl&#xe9;e nationale examine le projet de loi d'orientation agro-sylvo-pastorale et halieutique"
+  },
+  "u:https://fr.allafrica.com/stories/202612290322.html": {
+    "date": "2026-12-30",
+    "title": "S&#xe9;n&#xe9;gal: Senny camara, artiste musicienne - Autour de la calebasse de grand-m&#xe8;re..."
+  },
+  "u:https://fr.allafrica.com/stories/202612290324.html": {
+    "date": "2026-12-30",
+    "title": "S&#xe9;n&#xe9;gal: Cheikh Ndiaye - Du fauteuil de Dg au stand d'artiste"
+  },
+  "u:https://fr.allafrica.com/stories/202612290326.html": {
+    "date": "2026-12-30",
+    "title": "S&#xe9;n&#xe9;gal: Universit&#xe9; Cheikh Ahmadoul Khadim de Touba - Une initiative porteuse de nouvelles perspectives"
+  },
+  "u:https://fr.allafrica.com/stories/202612290333.html": {
+    "date": "2026-12-30",
+    "title": "Togo: Un premier semestre 2026 encourageant pour la sant&#xe9;"
+  },
   "u:https://fr.apanews.net/business/air-burkina-reprend-libreville": {
     "date": "2026-11-23",
     "title": "Air Burkina reprend sur Libreville"
@@ -918,6 +970,10 @@
   "u:https://fr.apanews.net/governance/can-maroc-2025-audience-record-et-revenus-en-hausse-de-95-caf": {
     "date": "2026-12-29",
     "title": "CAN Maroc 2025 : Audience record et revenus en hausse de 95% (CAF)"
+  },
+  "u:https://fr.apanews.net/governance/guinee-six-reformes-au-coeur-de-levaluation-du-secteur-minier": {
+    "date": "2026-12-30",
+    "title": "Guinée : six réformes au cœur de l’évaluation du secteur minier"
   },
   "u:https://fr.apanews.net/health/afrique-la-declaration-de-dakhla-fixe-dix-engagements-pour-renforcer-la-souverainete-sanitaire": {
     "date": "2026-11-23",
@@ -1202,6 +1258,10 @@
   "u:https://www.agenceecofin.com/actualites-finance/2411-143744-la-berd-lance-sa-guarantee-for-growth-en-afrique-via-la-cote-d-ivoire": {
     "date": "2026-11-25",
     "title": "La BERD lance sa « Guarantee for Growth » en Afrique, via la Côte d’Ivoire"
+  },
+  "u:https://www.agenceecofin.com/actualites-finance/2912-144727-rdc-apres-plus-de-20-ans-sans-or-la-bcc-reprend-ses-acquisitions-et-prevoit-de-les-stocker-aux-emirats": {
+    "date": "2026-12-30",
+    "title": "RDC : après plus de 20 ans sans or, la BCC reprend ses acquisitions et prévoit de les stocker aux Émirats"
   },
   "u:https://www.agenceecofin.com/actualites-industries/0112-143930-prix-du-cuivre-retour-sur-un-mois-de-novembre-decevant-sur-les-marches-mondiaux": {
     "date": "2026-12-02",
@@ -1495,6 +1555,10 @@
     "date": "2026-12-29",
     "title": "Égypte : l’Arabie saoudite mobilise plus de 20 millions $ pour financer les PME"
   },
+  "u:https://www.agenceecofin.com/actualites/2912-144711-cacao-ivoirien-le-rachat-des-stocks-continue-de-nourrir-les-tensions-entre-le-regulateur-et-l-interprofession": {
+    "date": "2026-12-30",
+    "title": "Cacao ivoirien : le rachat des stocks continue de nourrir les tensions entre le régulateur et l’interprofession"
+  },
   "u:https://www.agenceecofin.com/ecofin-pro/1312-144366-4-abonnements-mobiles-sur-5-seront-en-4g-ou-5g-en-afrique-subsaharienne-dici-2032-ericsson": {
     "date": "2026-12-14",
     "title": "4 abonnements mobiles sur 5 seront en 4G ou 5G en Afrique subsaharienne d'ici 2032 (Ericsson)"
@@ -1706,6 +1770,18 @@
   "u:https://www.financialafrik.com/2026/12/28/maroc-capgemini-prepare-labsorption-daltran": {
     "date": "2026-12-29",
     "title": "Maroc : Capgemini prépare l’absorption d’Altran"
+  },
+  "u:https://www.financialafrik.com/2026/12/29/congo-e2c-parel-60-milliards-fcfa-reseau-electrique": {
+    "date": "2026-12-30",
+    "title": "Congo : cinq banques mobilisent 60 milliards FCFA pour moderniser le réseau d’E2C"
+  },
+  "u:https://www.financialafrik.com/2026/12/29/maroc-telecom-fouzi-lekjaa-presidence-conseil-administration": {
+    "date": "2026-12-30",
+    "title": "Maroc Telecom : Fouzi Lekjaa prend la présidence du conseil d’administration"
+  },
+  "u:https://www.financialafrik.com/2026/12/29/togo-budget-2027-cdc-financement-epargne-longue": {
+    "date": "2026-12-30",
+    "title": "Togo : un budget 2027 en repli, une CDC pour mobiliser l’épargne longue"
   },
   "u:https://www.rfi.fr/fr/%c3%a9conomie/20261202-l-afrique-du-sud-%c3%a9chappe-%c3%a0-la-r%c3%a9cession-au-troisi%c3%a8me-trimestre": {
     "date": "2026-12-03",
